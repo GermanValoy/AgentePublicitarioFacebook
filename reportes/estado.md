@@ -1,24 +1,24 @@
 # Estado del agente
 
-_Actualizado: 21/11/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 22/11/2026 21:26 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
-- **Telegram:** conectado
-- **Versión del agente:** e513ad2 (20/11 21:32)
+- **Telegram:** conectado · 1 aprobación(es) esperando respuesta
+- **Versión del agente:** 9cf4093 (21/11 00:04)
 - **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 1 error_navegador, 5 publicada
+- **Últimos 7 días:** 4 publicada
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 21/11 12:18 | virus-2026-11-21 | Grupo nuevo 1 (…6047) |
-| 22/11 17:09 | bateria-2026-11-22 | Alguien sabe Yo se? Por un Tafi mejor |
 | 23/11 13:47 | consolas-2026-11-16 | Grupo nuevo 3 (…2145) |
 | 25/11 11:34 | limpieza-2026-11-18 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 26/11 16:52 | celulares-2026-11-19 | FERIA AMERICANA TAFI VIEJO |
 | 27/11 10:23 | netbook-2026-11-20 | Grupo nuevo 2 (…4801) |
+| 28/11 12:18 | virus-2026-11-21 | Grupo nuevo 1 (…6047) |
+| 29/11 17:09 | bateria-2026-11-22 | Alguien sabe Yo se? Por un Tafi mejor |
 
 ## Desde cuándo se puede publicar en cada grupo
 
@@ -55,13 +55,13 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-11-20 20:13:00 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
-- `2026-11-20 20:14:32 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
-- `2026-11-20 20:16:04 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
-- `2026-11-20 20:17:35 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
-- `2026-11-20 20:19:11 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
 - `2026-11-20 20:20:22 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
 - `2026-11-20 20:21:54 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
 - `2026-11-20 20:23:25 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
 - `2026-11-20 20:24:57 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
 - `2026-11-20 20:44:44 WARNING  Telegram: Bad Gateway`
+- `2026-11-21 01:45:21 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-11-21 06:11:20 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
+- `2026-11-21 09:45:26 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10065] Se ha intentado una operación de socket en un host no accesible>`
+- `2026-11-21 14:55:31 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
+- `2026-11-22 21:26:49 WARNING  No se pudo avisar por Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
