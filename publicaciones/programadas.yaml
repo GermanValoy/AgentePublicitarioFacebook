@@ -1,143 +1,141 @@
 # Calendario: cada grupo activo recibe 1 anuncio por semana, en días distintos.
-# Semana del 23/11 al 29/11. Se repite cada 7 días si no se actualiza.
-# El martes 24 queda libre: no hace falta (6 grupos en 6 días).
-# Por precaución se toman como publicadas virus-2026-11-21 y bateria-2026-11-22
-# (el reporte de la PC no se actualiza desde el 21/11 00:00).
+# Semana del 30/11 al 06/12. Se repite cada 7 días si no se actualiza.
+# El lunes 30 queda libre: no hace falta (6 grupos en 6 días).
+# El reporte de la PC no se actualiza desde el 22/11 21:26: por precaución se toma
+# como publicado todo el calendario de la semana del 23/11 (a la hora programada)
+# y cada grupo se programa al menos 1 hora después de cumplir sus 7 días.
 
 publicaciones:
-  - id: ssd-ram-2026-11-23
+  - id: bateria-2026-12-01
     activa: true
-    fecha: 2026-11-23        # Lunes; grupo disponible desde 23/11 13:58
-    hora: "16:12"
+    fecha: 2026-12-01        # Martes; grupo disponible desde 30/11 16:12 (si salió ssd-ram-2026-11-23)
+    hora: "11:37"
     grupos: ["Grupo nuevo 3 (…2145)"]
-    imagenes: [ssd-ram-2026-10-12.jpg]
+    imagenes: [bateria-2026-10-18.jpg]
     repetir_cada_dias: 7
     texto: |
-      ⚡ MEJORÁ TU PC CON DISCO SSD Y MEMORIA RAM ⚡
+      🔋 TIPS PARA QUE LA BATERÍA DEL CELU TE DURE MÁS 🔋
 
-      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo andan?} 👋 {¿Tu compu tarda una eternidad en prender?|¿La notebook se traba cuando abrís varias cosas?|¿Sentís que tu PC quedó lenta para lo que necesitás?} {Antes de cambiarla, se puede mejorar|Muchas veces no hace falta comprar otra|Con una mejora puede rendir mucho más}:
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo andan?} 👋 {Con el calor las baterías sufren más|En verano conviene cuidar más el celu|Unos consejos simples para el día a día}:
 
-      ➡️ Cambio a disco SSD: arranca y abre programas mucho más rápido.
-      ➡️ Ampliación de memoria RAM para trabajar con más cosas abiertas.
-      ➡️ Reinstalación de Windows y programas.
+      ✔️ No lo dejes cargando al sol ni debajo de la almohada.
+      ✔️ Usá un cargador en buen estado.
+      ✔️ Evitá jugar o usarlo mucho mientras carga.
+      ✔️ Si el pin de carga anda flojo, no lo fuerces.
 
-      {Te asesoramos según tu equipo y lo que usás|Revisamos tu equipo y te decimos qué conviene|Te explicamos las opciones sin vueltas}.
+      {Si tu celu no carga bien, se apaga solo o tiene la pantalla rota|Si el celu ya no carga como antes|Si necesitás un arreglo}, {lo revisamos con garantía y entrega rápida|traelo y te decimos qué tiene}. También {vendemos celulares e insumos|tenemos venta de celulares e insumos}.
 
       📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
       💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
       📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
 
-  - id: consolas-2026-11-25
+  - id: virus-2026-12-02
     activa: true
-    fecha: 2026-11-25        # Miercoles; grupo disponible desde 25/11 13:03
-    hora: "15:37"
+    fecha: 2026-12-02        # Miercoles; grupo disponible desde 02/12 15:37 (si salió consolas-2026-11-25)
+    hora: "18:14"
     grupos: ["Alguien Sabe!!! Tafi Viejo Ventas!!!"]
-    imagenes: [consolas-2026-10-05.jpg]
-    repetir_cada_dias: 7
-    texto: |
-      🎮 CONSOLAS LISTAS PARA LAS VACACIONES 🎮
-
-      {¡Hola a todos!|¡Buenas, vecinos!|¡Hola! ¿Qué tal?} 👋 {Se vienen las vacaciones y los chicos van a querer jugar.|Ya se vienen las fiestas y las vacaciones.|¿Tenés la Play guardada en un cajón?} {Dejá la consola a punto con nosotros|Te la preparamos para que no falle|La revisamos y te la dejamos lista}:
-
-      ➡️ Liberación de PS2, PS3 y PS4.
-      ➡️ Instalación de juegos.
-      ➡️ Mantenimiento y limpieza interna.
-
-      {Si se recalienta o el ventilador hace mucho ruido, una limpieza ayuda bastante|El polvo acumulado es una de las causas más comunes de recalentamiento|Una limpieza a tiempo evita problemas más grandes}.
-
-      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
-      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
-      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
-
-      {¡Consultanos sin compromiso!|¡Escribinos y coordinamos!} 🙌
-
-  - id: celulares-2026-11-26
-    activa: true
-    fecha: 2026-11-26        # Jueves; grupo disponible desde 21/11 13:26
-    hora: "11:48"
-    grupos: ["Alguien sabe Yo se? Por un Tafi mejor"]
-    imagenes: [servicios-celulares.jpg]
-    repetir_cada_dias: 7
-    texto: |
-      📱 ARREGLAMOS TU CELULAR EN TAFÍ VIEJO 📱
-
-      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo va?} 👋 {¿Pantalla rota, celu que no carga o bloqueado?|¿Se te rompió el vidrio o el celu no carga más?|¿Te olvidaste el patrón y no podés entrar al celu?} {Lo solucionamos con garantía y entrega rápida|Traelo al local y lo revisamos|Te damos una mano con eso}:
-
-      ➡️ Cambio de módulos y vidrios.
-      ➡️ Reparación de pin de carga.
-      ➡️ Desbloqueo banda negativa.
-      ➡️ Software y desbloqueo de patrón de seguridad.
-      ➡️ Venta de celulares e insumos.
-
-      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
-      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
-      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
-
-      {¡Te esperamos!|¡Consultanos sin compromiso!|¡Escribinos y te respondemos enseguida!} 🙌
-
-  - id: virus-2026-11-27
-    activa: true
-    fecha: 2026-11-27        # Viernes; grupo disponible desde 27/11 10:32
-    hora: "13:26"
-    grupos: ["Grupo nuevo 2 (…4801)"]
     imagenes: [virus-2026-11-21.jpg]
     repetir_cada_dias: 7
     texto: |
-      🛡️ 4 CONSEJOS PARA CUIDAR TU COMPU DE LOS VIRUS 🛡️
+      🛡️ ¿TU COMPU ANDA RARA? PUEDE TENER VIRUS 🛡️
 
-      {¡Hola a todos!|¡Buenas, vecinos!|¡Hola! ¿Cómo andan?} 👋 {Unos hábitos simples que ayudan mucho|Para que tu PC no se llene de virus, tené en cuenta esto|Tips rápidos para usar la compu más seguro}:
+      {¡Hola a todos!|¡Buenas, vecinos!|¡Hola! ¿Qué tal?} 👋 {Prestá atención a estas señales|Fijate si te pasa alguna de estas cosas|Estas son algunas señales de alerta}:
 
-      ✔️ Bajá programas solo de sus páginas oficiales.
-      ✔️ No abras adjuntos de correos que no esperabas.
-      ✔️ Mantené Windows y el antivirus al día.
-      ✔️ Cuidado con los pendrives que pasan de mano en mano.
+      🔸 Aparecen ventanas o publicidades que no abriste.
+      🔸 El navegador cambió de página de inicio solo.
+      🔸 La PC tarda mucho en prender o se tilda seguido.
 
-      {Si tu compu ya está lenta o aparecen ventanas raras|Si sospechás que tu PC tiene algo|Si necesitás dejarla en condiciones}, {la revisamos en el local o por asistencia remota|te ayudamos a limpiarla y, si hace falta, reinstalamos Windows y tus programas}.
+      {Revisamos tu equipo, lo dejamos limpio y, si hace falta, reinstalamos Windows y tus programas|Te ayudamos a dejarla segura y funcionando bien|La ponemos a punto para que la uses tranquilo}. {Muchas veces se resuelve por asistencia remota|También damos asistencia remota|Si no podés venir, vemos si se resuelve de forma remota}.
 
       📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
       💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
       📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
 
-  - id: limpieza-2026-11-28
+  - id: general-2026-12-03
     activa: true
-    fecha: 2026-11-28        # Sabado; grupo disponible desde 28/11 12:18 (si salió virus-2026-11-21)
-    hora: "16:41"
-    grupos: ["Grupo nuevo 1 (…6047)"]
-    imagenes: [limpieza-2026-11-18.jpg]
+    fecha: 2026-12-03        # Jueves; grupo disponible desde 03/12 11:48 (si salió celulares-2026-11-26)
+    hora: "17:46"
+    grupos: ["Alguien sabe Yo se? Por un Tafi mejor"]
+    imagenes: [BannerPublicidad.jpg]
     repetir_cada_dias: 7
     texto: |
-      🌡️ LIMPIEZA Y PASTA TÉRMICA PARA TU NOTEBOOK 🌡️
+      🛠️ SERVICIO TÉCNICO DE COMPUTADORAS Y CONSOLAS 🛠️
 
-      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Qué tal?} 👋 {Con este calor, las notebooks y PC sufren más|Ahora que hace calor conviene revisar esto|Si tu equipo se calienta de más, prestá atención}. {Estas son señales de que necesita una limpieza|Fijate si te pasa alguna de estas cosas}:
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo va?} 👋 {¿Tenés una compu o una consola que necesita una mano?|¿Algo de tecnología que no anda como debería?|Antes de las fiestas, dejá tus equipos a punto.} {Te contamos lo que hacemos|Estos son nuestros servicios|Esto es lo que podemos hacer por vos}:
 
-      🔸 El ventilador suena fuerte todo el tiempo.
-      🔸 Se calienta mucho el teclado o la base.
-      🔸 Se pone lenta o se apaga sola.
-
-      {Hacemos limpieza interna de ventiladores y cambio de pasta térmica|Te la desarmamos, limpiamos y cambiamos la pasta térmica|La dejamos limpia, con pasta térmica nueva y revisada} en PC, notebooks y netbooks.
+      💻 Reparación y mantenimiento de PC, notebooks, netbooks y tablets.
+      🔓 Desbloqueo de contraseñas, patrones y cuentas.
+      🧹 Limpieza interna y optimización.
+      🎮 Liberación de PS2, PS3 y PS4, instalación de juegos y limpieza.
 
       📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
       💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
       📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
 
-  - id: windows-2026-11-29
+      {¡Consultanos sin compromiso!|¡Te esperamos!|¡Escribinos y coordinamos!} 🙌
+
+  - id: ssd-ram-2026-12-04
     activa: true
-    fecha: 2026-11-29        # Domingo; grupo disponible desde 26/11 19:49
-    hora: "12:54"
-    grupos: ["FERIA AMERICANA TAFI VIEJO"]
+    fecha: 2026-12-04        # Viernes; grupo disponible desde 04/12 13:26 (si salió virus-2026-11-27)
+    hora: "18:29"
+    grupos: ["Grupo nuevo 2 (…4801)"]
+    imagenes: [ssd-ram-2026-10-12.jpg]
+    repetir_cada_dias: 7
+    texto: |
+      🚀 DALE UNA SEGUNDA VIDA A TU NOTEBOOK 🚀
+
+      {¡Hola a todos!|¡Buenas, vecinos!|¡Hola! ¿Cómo andan?} 👋 {¿Tu notebook tarda varios minutos en arrancar?|¿Se tilda cuando tenés el navegador y el Word abiertos?|¿Pensás que ya está para cambiarla?} {Muchas veces con una mejora vuelve a andar muy bien|Antes de comprar otra, consultanos|Puede que no haga falta cambiar la notebook}:
+
+      ➡️ Cambio de disco a SSD para que arranque y abra todo más rápido.
+      ➡️ Más memoria RAM para trabajar con varias cosas a la vez.
+      ➡️ Instalación de Windows y tus programas.
+
+      {Te decimos qué conviene según tu equipo|Revisamos tu compu y te explicamos las opciones|Te asesoramos sin vueltas}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+  - id: windows-2026-12-05
+    activa: true
+    fecha: 2026-12-05        # Sabado; grupo disponible desde 05/12 16:41 (si salió limpieza-2026-11-28)
+    hora: "18:52"
+    grupos: ["Grupo nuevo 1 (…6047)"]
     imagenes: [windows-2026-10-18.jpg]
     repetir_cada_dias: 7
     texto: |
-      💻 INSTALACIÓN DE WINDOWS, PROGRAMAS Y ASISTENCIA REMOTA 💻
+      💻 FORMATEO, WINDOWS Y PROGRAMAS PARA TU PC 💻
 
-      {¡Hola a todos!|¡Buenas, vecinos!|¡Hola! ¿Cómo andan?} 👋 {¿Necesitás formatear la compu?|¿Te falta algún programa para el trabajo o el estudio?|¿Tu PC quedó lenta y querés empezar de cero?} {Te la dejamos lista para usar|Nos encargamos de la instalación|Te la configuramos completa}:
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Qué tal?} 👋 {¿Necesitás formatear la compu?|¿Te falta algún programa para estudiar o trabajar?|¿Querés dejar la notebook como nueva?} {Nos encargamos de todo|Te dejamos el equipo listo para usar|Te configuramos la compu completa}:
 
       ➡️ Instalación de Windows 7, 8, 10 y 11.
       ➡️ Office, Acrobat Reader, Photoshop y Corel.
       ➡️ Asistencia remota para consultas y configuraciones.
-      ➡️ Puesta a punto de PC, notebooks y netbooks.
+      ➡️ PC, notebooks, netbooks y tablets.
 
-      {Muchas cosas se pueden resolver sin que salgas de tu casa|Si no podés acercarte, vemos si se resuelve de forma remota|Consultanos y vemos cuál es la mejor opción para vos}.
+      {Si no podés acercarte, vemos si se resuelve a distancia|Hay cosas que se solucionan sin que salgas de tu casa|Consultanos y vemos la mejor opción para vos}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+  - id: limpieza-2026-12-06
+    activa: true
+    fecha: 2026-12-06        # Domingo; grupo disponible desde 06/12 12:54 (si salió windows-2026-11-29)
+    hora: "16:23"
+    grupos: ["FERIA AMERICANA TAFI VIEJO"]
+    imagenes: [limpieza-2026-11-18.jpg]
+    repetir_cada_dias: 7
+    texto: |
+      🌡️ ¿TU NOTEBOOK SE CALIENTA DEMASIADO? 🌡️
+
+      {¡Hola a todos!|¡Buenas, vecinos!|¡Hola! ¿Cómo andan?} 👋 {Con estas temperaturas, las compus sufren|El calor de diciembre se siente también en las notebooks|Ahora que hace calor conviene revisar esto}. {Algunas señales de que necesita limpieza|Fijate si te pasa alguna de estas cosas}:
+
+      🔸 El ventilador suena fuerte aunque no estés haciendo nada.
+      🔸 Se calienta la base o el teclado.
+      🔸 Se pone lenta o se apaga de golpe.
+
+      {Hacemos limpieza interna y cambio de pasta térmica|La desarmamos, limpiamos el ventilador y cambiamos la pasta térmica|Te la dejamos limpia y con pasta térmica nueva} en PC, notebooks y netbooks.
 
       📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
       💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
