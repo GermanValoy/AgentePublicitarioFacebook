@@ -98,3 +98,15 @@ def test_repara_orig_head_danado(repos):
     # En Git para Windows un ORIG_HEAD vacío corta la sincronización: tiene que quedar reparado.
     orig = pc / ".git" / "ORIG_HEAD"
     assert not orig.exists() or len(orig.read_text().strip()) == 40
+
+
+@pytest.mark.parametrize("contenido", [b"", b"\x00" * 41])
+def test_repara_head_danado(repos, contenido):
+    """Error real en la PC tras un corte: 'fatal: not a git repository ... : .git'."""
+    claude, pc = repos
+    (pc / ".git" / "HEAD").write_bytes(contenido)
+    (claude / "publicaciones" / "programadas.yaml").write_text("publicaciones: [x]\n")
+    git(claude, "commit", "-qam", "semana")
+    git(claude, "push", "-q")
+    assert "bajaron" in sincronizar(pc)
+    assert (pc / ".git" / "HEAD").read_text().strip() == "ref: refs/heads/main"

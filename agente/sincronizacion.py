@@ -16,6 +16,7 @@ from pathlib import Path
 log = logging.getLogger("agente")
 
 RUTAS_A_SUBIR = ["publicaciones", "config", "reportes"]
+RAMA = "claude/cool-einstein-1k9uxt"
 IDENTIDAD = ["-c", "user.name=Agente (PC)", "-c", "user.email=agente-pc@users.noreply.github.com"]
 
 
@@ -40,10 +41,31 @@ def conectado(raiz: Path) -> bool:
     return (raiz / ".git").exists()
 
 
+def _reparar_head(git: Path) -> None:
+    """Si un corte de luz dejó .git/HEAD vacío o dañado, Git dice 'not a git repository'.
+    Se vuelve a apuntar a la rama del agente (no se pierde nada: los datos están en el resto de .git)."""
+    head = git / "HEAD"
+    try:
+        contenido = head.read_text(errors="replace").strip() if head.is_file() else ""
+    except OSError:
+        return
+    if contenido.startswith("ref: refs/") or re.fullmatch(r"[0-9a-f]{40}", contenido):
+        return
+    ramas = [r.relative_to(git / "refs" / "heads").as_posix()
+             for r in (git / "refs" / "heads").rglob("*") if r.is_file()] if (git / "refs" / "heads").is_dir() else []
+    rama = RAMA if RAMA in ramas or not ramas else ramas[0]
+    try:
+        head.write_text(f"ref: refs/heads/{rama}\n", encoding="ascii")
+        log.warning("Git: .git/HEAD estaba dañado (¿corte de luz?); se reparó apuntando a %s", rama)
+    except OSError:
+        pass
+
+
 def _destrabar(raiz: Path) -> None:
     """Quita candados viejos de Git y operaciones a medias (quedan si la PC se apaga o el proceso
     se corta en el medio). Sin esto Git falla con 'update_ref failed' o 'index.lock exists'."""
     git = raiz / ".git"
+    _reparar_head(git)
     limite = time.time() - 600
     for candado in [git / "index.lock", git / "HEAD.lock", git / "ORIG_HEAD.lock", *git.glob("refs/**/*.lock")]:
         try:
