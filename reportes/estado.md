@@ -1,11 +1,11 @@
 # Estado del agente
 
-_Actualizado: 30/11/2026 15:44 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 30/11/2026 19:48 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 4d2c20e (30/11 16:11)
+- **Versión del agente:** cd678d8 (30/11 15:45)
 - **Publicaciones hoy:** 1/3
 - **Últimos 7 días:** 1 publicada
 
@@ -59,7 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-11-30 13:05:54 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:06:54 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:07:54 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:08:54 ERROR    Error en la pasada; se reintenta en la próxima`
@@ -69,3 +68,4 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-11-30 13:24:15 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:25:15 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:26:15 ERROR    Error en la pasada; se reintenta en la próxima`
+- `2026-11-30 15:45:37 WARNING  GitHub: no se pudo sincronizar. git push falló:`
