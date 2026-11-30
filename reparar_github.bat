@@ -16,12 +16,14 @@ echo Paso 1: reparando el archivo HEAD de Git...
 del /f /q .git\index.lock 2>nul
 del /f /q .git\ORIG_HEAD 2>nul
 echo ref: refs/heads/%RAMA%> .git\HEAD
-git status >nul 2>nul && git fetch -q origin %RAMA% && git reset -q --hard origin/%RAMA% && goto listo
+git status >nul && git fetch -q origin %RAMA% && git reset -q --hard origin/%RAMA% && goto listo
 
 echo Paso 2: Git sigue danado. Se vuelve a descargar todo desde GitHub...
 xcopy /E /I /Y /Q publicaciones respaldo\publicaciones >nul
 xcopy /E /I /Y /Q config respaldo\config >nul
-if exist .git-danado rmdir /s /q .git-danado
+if exist .git-danado (attrib -h -s .git-danado & rmdir /s /q .git-danado)
+REM .git es una carpeta oculta y REN no encuentra carpetas ocultas: primero se le quita el atributo.
+attrib -h -s -r .git
 ren .git .git-danado || (echo No se pudo renombrar .git. Cerra las ventanas del agente y volve a intentar. & pause & exit /b 1)
 git init -q
 git remote add origin %REPO%
