@@ -6,6 +6,29 @@
 # no se actualiza el calendario. La rutina de los domingos respeta este plan y solo lo corrige si hace falta.
 
 publicaciones:
+
+  - id: consolas-2026-11-30
+    activa: true
+    fecha: 2026-11-30        # Lunes (agregada el mismo día)
+    hora: "15:34"
+    grupos: ["FERIA AMERICANA TAFI VIEJO"]
+    imagenes: [fiestas-consolas-2026-12.jpg]
+    texto: |
+      🎮 CONSOLAS LISTAS PARA LAS FIESTAS 🎮
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo andan?} 👋 {¿Te regalaron una consola o pensás regalar una?|¿Querés aprovechar las vacaciones para jugar?|¿La Play quedó guardada y querés volver a usarla?} {Te la dejamos lista|La ponemos a punto|Nos encargamos}:
+
+      🕹️ Liberación de PS2, PS3 y PS4.
+      🕹️ Instalación de juegos.
+      🕹️ Limpieza interna y mantenimiento (si hace ruido o se calienta).
+
+      {También vendemos celulares e insumos|Además tenemos venta de celulares e insumos}. {Trabajos con garantía|Trabajamos con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y coordinamos!|¡Te esperamos!} 🎄
   - id: bateria-2026-12-01
     activa: true
     fecha: 2026-12-01        # Martes; grupo disponible desde 30/11 16:12 (si salió ssd-ram-2026-11-23)
@@ -114,9 +137,9 @@ publicaciones:
       💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
       📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
 
-  - id: limpieza-2026-12-06
+  - id: limpieza-2026-12-07
     activa: true
-    fecha: 2026-12-06        # Domingo; grupo disponible desde 06/12 12:54 (si salió windows-2026-11-29)
+    fecha: 2026-12-07        # Lunes (movida del 6 por la publicación de hoy)
     hora: "16:23"
     grupos: ["FERIA AMERICANA TAFI VIEJO"]
     imagenes: [limpieza-2026-11-18.jpg]
