@@ -1,11 +1,11 @@
 # Estado del agente
 
-_Actualizado: 30/11/2026 20:28 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 30/11/2026 23:31 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** a826b2c (30/11 19:48)
+- **Versión del agente:** 8a1375a (30/11 20:28)
 - **Publicaciones hoy:** 1/3
 - **Últimos 7 días:** 1 publicada
 
@@ -59,7 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-11-30 13:06:54 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:07:54 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:08:54 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:22:15 ERROR    No se pudo escribir el reporte`
@@ -69,3 +68,4 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-11-30 13:25:15 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:26:15 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 15:45:37 WARNING  GitHub: no se pudo sincronizar. git push falló:`
+- `2026-11-30 22:11:05 WARNING  Telegram: Bad Gateway`
