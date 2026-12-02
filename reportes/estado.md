@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 02/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 02/12/2026 18:22 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 627cd9b (01/12 11:49)
-- **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 2 publicada
+- **Versión del agente:** c1a0d24 (02/12 00:01)
+- **Publicaciones hoy:** 1/3
+- **Últimos 7 días:** 3 publicada
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 02/12 18:14 | virus-2026-12-02 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 03/12 17:46 | general-2026-12-03 | Alguien sabe Yo se? Por un Tafi mejor |
 | 04/12 18:29 | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) |
 | 05/12 18:52 | windows-2026-12-05 | Grupo nuevo 1 (…6047) |
@@ -23,6 +22,7 @@ _Actualizado: 02/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene 
 | 11/12 12:26 | ssd-2026-12-11 | Alguien sabe Yo se? Por un Tafi mejor |
 | 12/12 16:47 | limpieza-2026-12-12 | Grupo nuevo 2 (…4801) |
 | 13/12 11:53 | netbook-2026-12-13 | Grupo nuevo 1 (…6047) |
+| 14/12 18:21 | general-2026-12-14 | FERIA AMERICANA TAFI VIEJO |
 
 ## Desde cuándo se puede publicar en cada grupo
 
@@ -31,7 +31,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | Grupo | Última publicación | Se puede desde | Días permitidos |
 |---|---|---|---|
 | FERIA AMERICANA TAFI VIEJO | 30/11 15:44 | 07/12 15:44 | todos |
-| Alguien Sabe!!! Tafi Viejo Ventas!!! | 18/11 13:03 | 25/11 13:03 | todos |
+| Alguien Sabe!!! Tafi Viejo Ventas!!! | 02/12 18:22 | 09/12 18:22 | todos |
 | Alguien sabe Yo se? Por un Tafi mejor | 14/11 13:26 | 21/11 13:26 | todos |
 | Grupo nuevo 1 (…6047) | 13/11 19:06 | 20/11 19:06 | todos |
 | Grupo nuevo 2 (…4801) | 20/11 10:32 | 27/11 10:32 | todos |
@@ -41,6 +41,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 | Fecha | Estado | Publicación | Grupo | Detalle |
 |---|---|---|---|---|
+| 02/12 18:22 | publicada | virus-2026-12-02 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Publicada automáticamente / captura: 20261202-182225-publicada.png |
 | 01/12 11:48 | publicada | bateria-2026-12-01 | Grupo nuevo 3 (…2145) | Publicada automáticamente / captura: 20261201-114832-publicada.png |
 | 30/11 15:44 | publicada | consolas-2026-11-30 | FERIA AMERICANA TAFI VIEJO | Publicada automáticamente / captura: 20261130-154407-publicada.png |
 | 22/11 21:26 | vencida | virus-2026-11-21 | Grupo nuevo 1 (…6047) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
@@ -55,17 +56,16 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | 11/11 14:59 | publicada | netbook-2026-11-11 | FERIA AMERICANA TAFI VIEJO | Publicada automáticamente / captura: 20261111-145906-publicada.png |
 | 10/11 20:19 | publicada | celulares-2026-11-10 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Publicada automáticamente / captura: 20261110-201926-publicada.png |
 | 09/11 11:29 | publicada | general-2026-11-09 | Grupo nuevo 3 (…2145) | Publicada automáticamente / captura: 20261109-112955-publicada.png |
-| 08/11 13:56 | vencida | netbook-2026-11-07 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 
 ## Avisos y errores recientes del registro
 
-- `2026-11-30 13:22:15 ERROR    No se pudo escribir el reporte`
-- `2026-11-30 13:22:15 ERROR    Error en la pasada; se reintenta en la próxima`
-- `2026-11-30 13:23:15 ERROR    Error en la pasada; se reintenta en la próxima`
-- `2026-11-30 13:24:15 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:25:15 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:26:15 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 15:45:37 WARNING  GitHub: no se pudo sincronizar. git push falló:`
 - `2026-11-30 22:11:05 WARNING  Telegram: Bad Gateway`
 - `2026-12-01 13:45:02 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-01 22:11:16 WARNING  Telegram: Bad Gateway`
+- `2026-12-02 05:45:32 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-12-02 06:04:20 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-12-02 09:20:22 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-12-02 18:00:32 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
