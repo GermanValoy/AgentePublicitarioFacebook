@@ -1,12 +1,12 @@
 # Estado del agente
 
-_Actualizado: 01/12/2026 11:48 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 02/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** f1f5d18 (01/12 08:33)
-- **Publicaciones hoy:** 1/3
+- **Versión del agente:** 627cd9b (01/12 11:49)
+- **Publicaciones hoy:** 0/3
 - **Últimos 7 días:** 2 publicada
 
 ## Próximas programadas
@@ -59,8 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-11-30 13:07:54 ERROR    Error en la pasada; se reintenta en la próxima`
-- `2026-11-30 13:08:54 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:22:15 ERROR    No se pudo escribir el reporte`
 - `2026-11-30 13:22:15 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 13:23:15 ERROR    Error en la pasada; se reintenta en la próxima`
@@ -69,3 +67,5 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-11-30 13:26:15 ERROR    Error en la pasada; se reintenta en la próxima`
 - `2026-11-30 15:45:37 WARNING  GitHub: no se pudo sincronizar. git push falló:`
 - `2026-11-30 22:11:05 WARNING  Telegram: Bad Gateway`
+- `2026-12-01 13:45:02 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-12-01 22:11:16 WARNING  Telegram: Bad Gateway`
