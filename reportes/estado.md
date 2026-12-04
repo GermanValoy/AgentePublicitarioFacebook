@@ -1,13 +1,13 @@
 # Estado del agente
 
-_Actualizado: 04/12/2026 19:11 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 04/12/2026 19:22 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** ebd7866 (04/12 00:10)
-- **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 1 error_navegador, 4 publicada
+- **Versión del agente:** 131deda (04/12 19:12)
+- **Publicaciones hoy:** 1/3
+- **Últimos 7 días:** 1 error_navegador, 5 publicada
 
 ## Próximas programadas
 
@@ -34,13 +34,14 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | Alguien Sabe!!! Tafi Viejo Ventas!!! | 02/12 18:22 | 09/12 18:22 | todos |
 | Alguien sabe Yo se? Por un Tafi mejor | 03/12 18:02 | 10/12 18:02 | todos |
 | Grupo nuevo 1 (…6047) | 13/11 19:06 | 20/11 19:06 | todos |
-| Grupo nuevo 2 (…4801) | 20/11 10:32 | 27/11 10:32 | todos |
+| Grupo nuevo 2 (…4801) | 04/12 19:21 | 11/12 19:21 | todos |
 | Grupo nuevo 3 (…2145) | 01/12 11:48 | 08/12 11:48 | todos |
 
 ## Últimos movimientos
 
 | Fecha | Estado | Publicación | Grupo | Detalle |
 |---|---|---|---|---|
+| 04/12 19:21 | publicada | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261204-192134-publicada.png |
 | 04/12 19:10 | error_navegador | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) | Error inesperado: no se abrió la ventana «Crear publicación» con el cuadro para escribir / captura: 20261204-191023-erro |
 | 03/12 18:02 | publicada | general-2026-12-03 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261203-180247-publicada.png |
 | 02/12 18:22 | publicada | virus-2026-12-02 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Publicada automáticamente / captura: 20261202-182225-publicada.png |
@@ -55,7 +56,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | 14/11 13:13 | error_navegador | ssd-ram-2026-11-14 | Alguien sabe Yo se? Por un Tafi mejor | Error inesperado: no se abrió la ventana «Crear publicación» con el cuadro para escribir / captura: 20261114-131334-erro |
 | 13/11 19:06 | publicada | consolas-2026-11-13 | Grupo nuevo 1 (…6047) | Publicada automáticamente / captura: 20261113-190642-publicada.png |
 | 12/11 10:51 | publicada | windows-2026-11-12 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261112-105138-publicada.png |
-| 11/11 14:59 | publicada | netbook-2026-11-11 | FERIA AMERICANA TAFI VIEJO | Publicada automáticamente / captura: 20261111-145906-publicada.png |
 
 ## Avisos y errores recientes del registro
 
