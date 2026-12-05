@@ -1,12 +1,12 @@
 # Estado del agente
 
-_Actualizado: 04/12/2026 19:22 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 05/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 131deda (04/12 19:12)
-- **Publicaciones hoy:** 1/3
+- **Versión del agente:** 5d0ee5d (04/12 19:22)
+- **Publicaciones hoy:** 0/3
 - **Últimos 7 días:** 1 error_navegador, 5 publicada
 
 ## Próximas programadas
@@ -59,8 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-03 22:11:51 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
-- `2026-12-04 01:45:20 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
 - `2026-12-04 05:45:06 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-04 09:45:22 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-04 09:46:08 WARNING  Telegram: Sin conexión con Telegram: Remote end closed connection without response`
@@ -69,3 +67,5 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-04 10:25:41 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-04 13:45:15 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-04 19:10:23 ERROR    Error inesperado al publicar`
+- `2026-12-04 21:45:04 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-12-04 22:11:54 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
