@@ -139,8 +139,8 @@ publicaciones:
 
   - id: limpieza-2026-12-07
     activa: true
-    fecha: 2026-12-07        # Lunes (movida del 6 por la publicación de hoy)
-    hora: "16:23"
+    fecha: 2026-12-07        # Lunes (movida del 6; hora corrida el 06/12: el grupo recién acepta desde las 15:44)
+    hora: "17:14"
     grupos: ["FERIA AMERICANA TAFI VIEJO"]
     imagenes: [limpieza-2026-11-18.jpg]
     texto: |
