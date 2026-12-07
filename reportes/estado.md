@@ -1,13 +1,13 @@
 # Estado del agente
 
-_Actualizado: 06/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 07/12/2026 00:29 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 62b9e7d (05/12 10:21)
+- **Versión del agente:** 60bbded (06/12 00:04)
 - **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 1 error_navegador, 5 publicada
+- **Últimos 7 días:** 1 error_navegador, 5 publicada, 1 vencida
 
 ## Próximas programadas
 
@@ -41,6 +41,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 | Fecha | Estado | Publicación | Grupo | Detalle |
 |---|---|---|---|---|
+| 06/12 06:56 | vencida | windows-2026-12-05 | Grupo nuevo 1 (…6047) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 | 04/12 19:21 | publicada | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261204-192134-publicada.png |
 | 04/12 19:10 | error_navegador | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) | Error inesperado: no se abrió la ventana «Crear publicación» con el cuadro para escribir / captura: 20261204-191023-erro |
 | 03/12 18:02 | publicada | general-2026-12-03 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261203-180247-publicada.png |
@@ -55,11 +56,9 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | 14/11 13:26 | publicada | ssd-ram-2026-11-14 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261114-132559-publicada.png |
 | 14/11 13:13 | error_navegador | ssd-ram-2026-11-14 | Alguien sabe Yo se? Por un Tafi mejor | Error inesperado: no se abrió la ventana «Crear publicación» con el cuadro para escribir / captura: 20261114-131334-erro |
 | 13/11 19:06 | publicada | consolas-2026-11-13 | Grupo nuevo 1 (…6047) | Publicada automáticamente / captura: 20261113-190642-publicada.png |
-| 12/11 10:51 | publicada | windows-2026-11-12 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261112-105138-publicada.png |
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-04 22:11:54 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
 - `2026-12-05 05:45:28 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-05 08:06:45 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-05 08:07:15 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
@@ -69,3 +68,4 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-05 08:09:15 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-05 10:21:58 WARNING  GitHub: no se pudo sincronizar. No se pudo bajar lo nuevo de GitHub (se reintenta en 30 minutos). Detalle:`
 - `2026-12-05 19:04:17 WARNING  Telegram: Sin conexión con Telegram: <urlopen error _ssl.c:983: The handshake operation timed out>`
+- `2026-12-06 09:51:39 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
