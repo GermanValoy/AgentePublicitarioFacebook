@@ -1,13 +1,13 @@
 # Estado del agente
 
-_Actualizado: 07/12/2026 14:07 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 07/12/2026 16:50 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** cbb922b (07/12 12:17)
+- **Versión del agente:** a619fd6 (07/12 14:07)
 - **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 1 error_navegador, 5 publicada, 1 vencida
+- **Últimos 7 días:** 1 error_navegador, 4 publicada, 1 vencida
 
 ## Próximas programadas
 
