@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 09/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 09/12/2026 12:27 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 6898ca6 (08/12 18:34)
-- **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 1 error_navegador, 4 publicada, 1 vencida
+- **Versión del agente:** dfde89b (09/12 00:09)
+- **Publicaciones hoy:** 1/3
+- **Últimos 7 días:** 1 error_navegador, 5 publicada, 1 vencida
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 09/12 11:12 | consolas-2026-12-09 | Grupo nuevo 3 (…2145) |
 | 10/12 17:38 | celulares-2026-12-10 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 11/12 12:26 | ssd-2026-12-11 | Alguien sabe Yo se? Por un Tafi mejor |
 | 12/12 16:47 | limpieza-2026-12-12 | Grupo nuevo 2 (…4801) |
@@ -23,6 +22,7 @@ _Actualizado: 09/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene 
 | 18/12 12:44 | netbook-2026-12-18 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 19/12 11:31 | celulares-2026-12-19 | Alguien sabe Yo se? Por un Tafi mejor |
 | 20/12 17:16 | consolas-2026-12-20 | Grupo nuevo 2 (…4801) |
+| 21/12 13:58 | limpieza-2026-12-21 | Grupo nuevo 1 (…6047) |
 
 ## Desde cuándo se puede publicar en cada grupo
 
@@ -35,12 +35,13 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | Alguien sabe Yo se? Por un Tafi mejor | 03/12 18:02 | 10/12 18:02 | todos |
 | Grupo nuevo 1 (…6047) | 13/11 19:06 | 20/11 19:06 | todos |
 | Grupo nuevo 2 (…4801) | 04/12 19:21 | 11/12 19:21 | todos |
-| Grupo nuevo 3 (…2145) | 01/12 11:48 | 08/12 11:48 | todos |
+| Grupo nuevo 3 (…2145) | 09/12 12:26 | 16/12 12:26 | todos |
 
 ## Últimos movimientos
 
 | Fecha | Estado | Publicación | Grupo | Detalle |
 |---|---|---|---|---|
+| 09/12 12:26 | publicada | consolas-2026-12-09 | Grupo nuevo 3 (…2145) | Publicada automáticamente / captura: 20261209-122607-publicada.png |
 | 07/12 17:27 | publicada | limpieza-2026-12-07 | FERIA AMERICANA TAFI VIEJO | Publicada automáticamente / captura: 20261207-172735-publicada.png |
 | 06/12 06:56 | vencida | windows-2026-12-05 | Grupo nuevo 1 (…6047) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 | 04/12 19:21 | publicada | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261204-192134-publicada.png |
@@ -55,7 +56,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | 18/11 13:03 | publicada | limpieza-2026-11-18 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Publicada automáticamente / captura: 20261118-130354-publicada.png |
 | 16/11 13:58 | publicada | consolas-2026-11-16 | Grupo nuevo 3 (…2145) | Publicada automáticamente / captura: 20261116-135816-publicada.png |
 | 14/11 13:26 | publicada | ssd-ram-2026-11-14 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261114-132559-publicada.png |
-| 14/11 13:13 | error_navegador | ssd-ram-2026-11-14 | Alguien sabe Yo se? Por un Tafi mejor | Error inesperado: no se abrió la ventana «Crear publicación» con el cuadro para escribir / captura: 20261114-131334-erro |
 
 ## Avisos y errores recientes del registro
 
