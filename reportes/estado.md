@@ -1,13 +1,13 @@
 # Estado del agente
 
-_Actualizado: 09/12/2026 12:27 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 10/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** dfde89b (09/12 00:09)
-- **Publicaciones hoy:** 1/3
-- **Últimos 7 días:** 1 error_navegador, 5 publicada, 1 vencida
+- **Versión del agente:** fabb778 (09/12 12:27)
+- **Publicaciones hoy:** 0/3
+- **Últimos 7 días:** 1 error_navegador, 4 publicada, 1 vencida
 
 ## Próximas programadas
 
@@ -59,8 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-05 08:08:15 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
-- `2026-12-05 08:08:45 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-05 08:09:15 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-05 10:21:58 WARNING  GitHub: no se pudo sincronizar. No se pudo bajar lo nuevo de GitHub (se reintenta en 30 minutos). Detalle:`
 - `2026-12-05 19:04:17 WARNING  Telegram: Sin conexión con Telegram: <urlopen error _ssl.c:983: The handshake operation timed out>`
@@ -69,3 +67,5 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-07 22:11:21 WARNING  Telegram: Bad Gateway`
 - `2026-12-08 00:45:55 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
 - `2026-12-08 01:52:10 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-12-09 21:51:44 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
+- `2026-12-09 22:10:42 WARNING  Telegram: Bad Gateway`
