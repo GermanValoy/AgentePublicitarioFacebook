@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 10/12/2026 15:07 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 10/12/2026 22:11 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** c8ff5b4 (10/12 00:07)
+- **Versión del agente:** a3385e2 (10/12 15:07)
 - **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 1 error_navegador, 4 publicada, 1 vencida
+- **Últimos 7 días:** 1 error_navegador, 3 publicada, 1 vencida
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 10/12 17:38 | celulares-2026-12-10 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 11/12 12:26 | ssd-2026-12-11 | Alguien sabe Yo se? Por un Tafi mejor |
 | 12/12 16:47 | limpieza-2026-12-12 | Grupo nuevo 2 (…4801) |
 | 13/12 11:53 | netbook-2026-12-13 | Grupo nuevo 1 (…6047) |
@@ -23,6 +22,7 @@ _Actualizado: 10/12/2026 15:07 (America/Argentina/Tucuman). Si esta fecha tiene 
 | 19/12 11:31 | celulares-2026-12-19 | Alguien sabe Yo se? Por un Tafi mejor |
 | 20/12 17:16 | consolas-2026-12-20 | Grupo nuevo 2 (…4801) |
 | 21/12 13:58 | limpieza-2026-12-21 | Grupo nuevo 1 (…6047) |
+| 22/12 10:42 | virus-2026-12-22 | FERIA AMERICANA TAFI VIEJO |
 
 ## Desde cuándo se puede publicar en cada grupo
 
