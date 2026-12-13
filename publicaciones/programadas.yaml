@@ -268,8 +268,8 @@ publicaciones:
 
   - id: general-2026-12-14
     activa: true
-    fecha: 2026-12-14        # Lunes
-    hora: "18:21"
+    fecha: 2026-12-14        # Lunes (hora corrida el 13/12: el grupo acepta desde las 17:27 y hace falta 1 h de margen)
+    hora: "18:47"
     grupos: ["FERIA AMERICANA TAFI VIEJO"]
     imagenes: [fin-de-anio-2026-12.jpg]
     texto: |
