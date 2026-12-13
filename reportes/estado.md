@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 13/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 13/12/2026 13:38 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 260113a (12/12 18:55)
-- **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 1 error_navegador, 4 publicada, 2 vencida
+- **Versión del agente:** 8d1fe9a (13/12 00:30)
+- **Publicaciones hoy:** 1/3
+- **Últimos 7 días:** 1 error_navegador, 5 publicada, 1 vencida
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 13/12 11:53 | netbook-2026-12-13 | Grupo nuevo 1 (…6047) |
 | 14/12 18:21 | general-2026-12-14 | FERIA AMERICANA TAFI VIEJO |
 | 17/12 16:09 | windows-2026-12-17 | Grupo nuevo 3 (…2145) |
 | 18/12 12:44 | netbook-2026-12-18 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
@@ -23,6 +22,7 @@ _Actualizado: 13/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene 
 | 22/12 10:42 | virus-2026-12-22 | FERIA AMERICANA TAFI VIEJO |
 | 26/12 12:17 | limpieza-2026-12-26 | Grupo nuevo 3 (…2145) |
 | 27/12 17:52 | ssd-2026-12-27 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
+| 28/12 11:24 | consolas-2026-12-28 | Alguien sabe Yo se? Por un Tafi mejor |
 
 ## Desde cuándo se puede publicar en cada grupo
 
@@ -33,7 +33,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | FERIA AMERICANA TAFI VIEJO | 07/12 17:27 | 14/12 17:27 | todos |
 | Alguien Sabe!!! Tafi Viejo Ventas!!! | 02/12 18:22 | 09/12 18:22 | todos |
 | Alguien sabe Yo se? Por un Tafi mejor | 11/12 13:37 | 18/12 13:37 | todos |
-| Grupo nuevo 1 (…6047) | 13/11 19:06 | 20/11 19:06 | todos |
+| Grupo nuevo 1 (…6047) | 13/12 13:37 | 20/12 13:37 | todos |
 | Grupo nuevo 2 (…4801) | 12/12 18:54 | 19/12 18:54 | todos |
 | Grupo nuevo 3 (…2145) | 09/12 12:26 | 16/12 12:26 | todos |
 
@@ -41,6 +41,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 | Fecha | Estado | Publicación | Grupo | Detalle |
 |---|---|---|---|---|
+| 13/12 13:37 | publicada | netbook-2026-12-13 | Grupo nuevo 1 (…6047) | Publicada automáticamente / captura: 20261213-133704-publicada.png |
 | 12/12 18:54 | publicada | limpieza-2026-12-12 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261212-185414-publicada.png |
 | 11/12 13:37 | publicada | ssd-2026-12-11 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261211-133726-publicada.png |
 | 11/12 13:26 | error_navegador | ssd-2026-12-11 | Alguien sabe Yo se? Por un Tafi mejor | Error inesperado: no se abrió la ventana «Crear publicación» con el cuadro para escribir / captura: 20261211-132642-erro |
@@ -55,11 +56,9 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | 01/12 11:48 | publicada | bateria-2026-12-01 | Grupo nuevo 3 (…2145) | Publicada automáticamente / captura: 20261201-114832-publicada.png |
 | 30/11 15:44 | publicada | consolas-2026-11-30 | FERIA AMERICANA TAFI VIEJO | Publicada automáticamente / captura: 20261130-154407-publicada.png |
 | 22/11 21:26 | vencida | virus-2026-11-21 | Grupo nuevo 1 (…6047) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
-| 20/11 10:32 | publicada | netbook-2026-11-20 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261120-103212-publicada.png |
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-10 01:51:26 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-10 05:51:41 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-10 09:51:37 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-11 09:33:40 WARNING  GitHub: no se pudo sincronizar. No se pudo bajar lo nuevo de GitHub (se reintenta en 30 minutos). Detalle:`
@@ -69,3 +68,4 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-12 09:51:29 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-12 20:22:17 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
 - `2026-12-12 22:10:53 WARNING  Telegram: Bad Gateway`
+- `2026-12-13 05:51:18 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
