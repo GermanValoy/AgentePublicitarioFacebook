@@ -1,13 +1,13 @@
 # Estado del agente
 
-_Actualizado: 15/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 15/12/2026 15:35 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 21e0ea5 (14/12 23:33)
+- **Versión del agente:** 337122f (15/12 00:04)
 - **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 1 error_navegador, 4 publicada, 1 vencida
+- **Últimos 7 días:** 1 error_navegador, 4 publicada, 2 vencida
 
 ## Próximas programadas
 
@@ -41,6 +41,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 | Fecha | Estado | Publicación | Grupo | Detalle |
 |---|---|---|---|---|
+| 15/12 06:50 | vencida | general-2026-12-14 | FERIA AMERICANA TAFI VIEJO | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 | 13/12 13:37 | publicada | netbook-2026-12-13 | Grupo nuevo 1 (…6047) | Publicada automáticamente / captura: 20261213-133704-publicada.png |
 | 12/12 18:54 | publicada | limpieza-2026-12-12 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261212-185414-publicada.png |
 | 11/12 13:37 | publicada | ssd-2026-12-11 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261211-133726-publicada.png |
@@ -55,13 +56,9 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | 02/12 18:22 | publicada | virus-2026-12-02 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Publicada automáticamente / captura: 20261202-182225-publicada.png |
 | 01/12 11:48 | publicada | bateria-2026-12-01 | Grupo nuevo 3 (…2145) | Publicada automáticamente / captura: 20261201-114832-publicada.png |
 | 30/11 15:44 | publicada | consolas-2026-11-30 | FERIA AMERICANA TAFI VIEJO | Publicada automáticamente / captura: 20261130-154407-publicada.png |
-| 22/11 21:26 | vencida | virus-2026-11-21 | Grupo nuevo 1 (…6047) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-12 22:10:53 WARNING  Telegram: Bad Gateway`
-- `2026-12-13 05:51:18 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
-- `2026-12-13 20:45:38 WARNING  Telegram: Sin conexión con Telegram: <urlopen error _ssl.c:983: The handshake operation timed out>`
 - `2026-12-13 22:11:44 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
 - `2026-12-14 05:32:31 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10065] Se ha intentado una operación de socket en un host no accesible>`
 - `2026-12-14 23:33:40 WARNING  No se pudo avisar por Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
@@ -69,3 +66,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-14 23:33:46 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-14 23:34:16 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-14 23:34:46 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
+- `2026-12-15 05:12:54 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
+- `2026-12-15 08:12:50 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
+- `2026-12-15 15:35:10 WARNING  No se pudo avisar por Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
