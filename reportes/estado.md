@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 14/12/2026 10:53 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 14/12/2026 23:33 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 144dba4 (14/12 00:28)
+- **Versión del agente:** c754e0e (14/12 10:54)
 - **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 1 error_navegador, 5 publicada, 1 vencida
+- **Últimos 7 días:** 1 error_navegador, 4 publicada, 1 vencida
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 14/12 18:47 | general-2026-12-14 | FERIA AMERICANA TAFI VIEJO |
 | 17/12 16:09 | windows-2026-12-17 | Grupo nuevo 3 (…2145) |
 | 18/12 12:44 | netbook-2026-12-18 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 19/12 11:31 | celulares-2026-12-19 | Alguien sabe Yo se? Por un Tafi mejor |
@@ -23,6 +22,7 @@ _Actualizado: 14/12/2026 10:53 (America/Argentina/Tucuman). Si esta fecha tiene 
 | 26/12 12:17 | limpieza-2026-12-26 | Grupo nuevo 3 (…2145) |
 | 27/12 17:52 | ssd-2026-12-27 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 28/12 11:24 | consolas-2026-12-28 | Alguien sabe Yo se? Por un Tafi mejor |
+| 29/12 16:33 | celulares-2026-12-29 | Grupo nuevo 2 (…4801) |
 
 ## Desde cuándo se puede publicar en cada grupo
 
@@ -59,7 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-11 13:26:42 ERROR    Error inesperado al publicar`
 - `2026-12-11 17:51:48 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-11 22:10:41 WARNING  Telegram: Bad Gateway`
 - `2026-12-12 09:51:29 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
@@ -69,3 +68,4 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-13 20:45:38 WARNING  Telegram: Sin conexión con Telegram: <urlopen error _ssl.c:983: The handshake operation timed out>`
 - `2026-12-13 22:11:44 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
 - `2026-12-14 05:32:31 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10065] Se ha intentado una operación de socket en un host no accesible>`
+- `2026-12-14 23:33:40 WARNING  No se pudo avisar por Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
