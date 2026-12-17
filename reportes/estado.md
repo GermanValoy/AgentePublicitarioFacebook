@@ -1,11 +1,11 @@
 # Estado del agente
 
-_Actualizado: 16/12/2026 18:50 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 17/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 37db3ad (15/12 15:35)
+- **Versión del agente:** 00d90d2 (16/12 18:50)
 - **Publicaciones hoy:** 0/3
 - **Últimos 7 días:** 1 error_navegador, 3 publicada, 2 vencida
 
