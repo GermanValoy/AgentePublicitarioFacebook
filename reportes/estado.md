@@ -1,11 +1,11 @@
 # Estado del agente
 
-_Actualizado: 17/12/2026 15:54 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 18/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
-- **Telegram:** conectado
-- **Versión del agente:** 78c9973 (17/12 15:15)
+- **Telegram:** conectado · 1 aprobación(es) esperando respuesta
+- **Versión del agente:** 819f7a8 (17/12 15:54)
 - **Publicaciones hoy:** 0/3
 - **Últimos 7 días:** 1 error_navegador, 3 publicada, 2 vencida
 
@@ -13,7 +13,6 @@ _Actualizado: 17/12/2026 15:54 (America/Argentina/Tucuman). Si esta fecha tiene 
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 17/12 16:09 | windows-2026-12-17 | Grupo nuevo 3 (…2145) |
 | 18/12 12:44 | netbook-2026-12-18 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 19/12 11:31 | celulares-2026-12-19 | Alguien sabe Yo se? Por un Tafi mejor |
 | 20/12 17:16 | consolas-2026-12-20 | Grupo nuevo 2 (…4801) |
@@ -23,6 +22,7 @@ _Actualizado: 17/12/2026 15:54 (America/Argentina/Tucuman). Si esta fecha tiene 
 | 27/12 17:52 | ssd-2026-12-27 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 28/12 11:24 | consolas-2026-12-28 | Alguien sabe Yo se? Por un Tafi mejor |
 | 29/12 16:33 | celulares-2026-12-29 | Grupo nuevo 2 (…4801) |
+| 30/12 12:08 | general-2026-12-30 | Grupo nuevo 1 (…6047) |
 
 ## Desde cuándo se puede publicar en cada grupo
 
@@ -59,13 +59,13 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-17 15:25:51 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
-- `2026-12-17 15:26:33 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10053] Se ha anulado una conexión establecida por el software en su equipo host>`
-- `2026-12-17 15:29:25 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
-- `2026-12-17 15:30:16 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
-- `2026-12-17 15:31:38 WARNING  Telegram: Sin conexión con Telegram: <urlopen error _ssl.c:983: The handshake operation timed out>`
-- `2026-12-17 15:32:30 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
-- `2026-12-17 15:35:45 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
-- `2026-12-17 15:37:55 WARNING  Telegram: Sin conexión con Telegram: <urlopen error _ssl.c:983: The handshake operation timed out>`
-- `2026-12-17 15:39:11 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
-- `2026-12-17 15:54:36 WARNING  No se pudo avisar por Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
+- `2026-12-17 17:54:23 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
+- `2026-12-17 17:54:53 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
+- `2026-12-17 17:55:25 WARNING  GitHub: no se pudo sincronizar. No se pudo bajar lo nuevo de GitHub (se reintenta en 30 minutos). Detalle: fatal: unable to access 'https://github.com/GermanValoy/AgentePublicitarioFacebook.g`
+- `2026-12-17 17:55:26 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
+- `2026-12-17 17:55:56 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
+- `2026-12-17 17:56:27 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
+- `2026-12-17 17:56:58 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
+- `2026-12-17 17:57:28 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
+- `2026-12-17 21:56:29 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
+- `2026-12-17 22:11:06 WARNING  Telegram: Bad Gateway`
