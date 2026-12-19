@@ -1,12 +1,12 @@
 # Estado del agente
 
-_Actualizado: 18/12/2026 15:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 19/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** f033970 (18/12 13:07)
-- **Publicaciones hoy:** 1/3
+- **Versión del agente:** adaadc9 (18/12 15:00)
+- **Publicaciones hoy:** 0/3
 - **Últimos 7 días:** 3 publicada, 2 vencida
 
 ## Próximas programadas
@@ -59,8 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-17 17:55:25 WARNING  GitHub: no se pudo sincronizar. No se pudo bajar lo nuevo de GitHub (se reintenta en 30 minutos). Detalle: fatal: unable to access 'https://github.com/GermanValoy/AgentePublicitarioFacebook.g`
-- `2026-12-17 17:55:26 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-17 17:55:56 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-17 17:56:27 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-17 17:56:58 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
@@ -69,3 +67,5 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-17 22:11:06 WARNING  Telegram: Bad Gateway`
 - `2026-12-18 09:53:53 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-18 11:11:06 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-12-18 22:10:55 WARNING  Telegram: Too Many Requests: retry after 5`
+- `2026-12-18 23:22:10 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
