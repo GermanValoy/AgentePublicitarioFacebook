@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 19/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 19/12/2026 11:41 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** adaadc9 (18/12 15:00)
-- **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 3 publicada, 2 vencida
+- **Versión del agente:** bd50c8b (19/12 00:09)
+- **Publicaciones hoy:** 1/3
+- **Últimos 7 días:** 4 publicada, 2 vencida
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 19/12 11:31 | celulares-2026-12-19 | Alguien sabe Yo se? Por un Tafi mejor |
 | 20/12 17:16 | consolas-2026-12-20 | Grupo nuevo 2 (…4801) |
 | 21/12 13:58 | limpieza-2026-12-21 | Grupo nuevo 1 (…6047) |
 | 22/12 10:42 | virus-2026-12-22 | FERIA AMERICANA TAFI VIEJO |
@@ -32,7 +31,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 |---|---|---|---|
 | FERIA AMERICANA TAFI VIEJO | 07/12 17:27 | 14/12 17:27 | todos |
 | Alguien Sabe!!! Tafi Viejo Ventas!!! | 18/12 13:05 | 25/12 13:05 | todos |
-| Alguien sabe Yo se? Por un Tafi mejor | 11/12 13:37 | 18/12 13:37 | todos |
+| Alguien sabe Yo se? Por un Tafi mejor | 19/12 11:40 | 26/12 11:40 | todos |
 | Grupo nuevo 1 (…6047) | 13/12 13:37 | 20/12 13:37 | todos |
 | Grupo nuevo 2 (…4801) | 12/12 18:54 | 19/12 18:54 | todos |
 | Grupo nuevo 3 (…2145) | 09/12 12:26 | 16/12 12:26 | todos |
@@ -41,6 +40,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 | Fecha | Estado | Publicación | Grupo | Detalle |
 |---|---|---|---|---|
+| 19/12 11:40 | publicada | celulares-2026-12-19 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261219-114039-publicada.png |
 | 18/12 13:05 | publicada | netbook-2026-12-18 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Publicada automáticamente / captura: 20261218-130551-publicada.png |
 | 18/12 04:13 | vencida | windows-2026-12-17 | Grupo nuevo 3 (…2145) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 | 15/12 06:50 | vencida | general-2026-12-14 | FERIA AMERICANA TAFI VIEJO | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
@@ -55,13 +55,9 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | 04/12 19:21 | publicada | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261204-192134-publicada.png |
 | 04/12 19:10 | error_navegador | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) | Error inesperado: no se abrió la ventana «Crear publicación» con el cuadro para escribir / captura: 20261204-191023-erro |
 | 03/12 18:02 | publicada | general-2026-12-03 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261203-180247-publicada.png |
-| 02/12 18:22 | publicada | virus-2026-12-02 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Publicada automáticamente / captura: 20261202-182225-publicada.png |
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-17 17:55:56 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
-- `2026-12-17 17:56:27 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
-- `2026-12-17 17:56:58 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-17 17:57:28 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-17 21:56:29 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
 - `2026-12-17 22:11:06 WARNING  Telegram: Bad Gateway`
@@ -69,3 +65,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-18 11:11:06 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-18 22:10:55 WARNING  Telegram: Too Many Requests: retry after 5`
 - `2026-12-18 23:22:10 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
+- `2026-12-19 01:53:58 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-12-19 05:54:03 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
+- `2026-12-19 09:05:56 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
