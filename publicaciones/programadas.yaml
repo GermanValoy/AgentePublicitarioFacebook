@@ -1,141 +1,11 @@
-# CALENDARIO DE DICIEMBRE 2026 (planificado el 30/11)
+# CALENDARIO DE DICIEMBRE 2026 Y ENERO 2027 (diciembre planificado el 30/11, enero agregado el 20/12)
 # Cada grupo activo recibe 1 anuncio cada 8 o 9 días (la regla anti-baneo pide al menos 7),
-# como máximo 1 publicación por día, entre las 10 y las 19 hs. El 7, 8, 15, 16, 23, 24 y 25 quedan libres.
-# Temas de fiestas y vacaciones, sin repetir tema en un mismo grupo dentro del mes.
-# Las publicaciones de la última vuelta (26 al 31/12) se repiten cada 7 días por si en enero
+# como máximo 1 publicación por día, entre las 10 y las 19 hs.
+# Temas de verano, vacaciones y vuelta a clases, sin repetir tema en un mismo grupo dentro del mes.
+# Las publicaciones de la última vuelta (27/01 al 01/02) se repiten cada 7 días por si en febrero
 # no se actualiza el calendario. La rutina de los domingos respeta este plan y solo lo corrige si hace falta.
 
 publicaciones:
-
-  - id: consolas-2026-11-30
-    activa: true
-    fecha: 2026-11-30        # Lunes (agregada el mismo día)
-    hora: "15:34"
-    grupos: ["FERIA AMERICANA TAFI VIEJO"]
-    imagenes: [fiestas-consolas-2026-12.jpg]
-    texto: |
-      🎮 CONSOLAS LISTAS PARA LAS FIESTAS 🎮
-
-      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo andan?} 👋 {¿Te regalaron una consola o pensás regalar una?|¿Querés aprovechar las vacaciones para jugar?|¿La Play quedó guardada y querés volver a usarla?} {Te la dejamos lista|La ponemos a punto|Nos encargamos}:
-
-      🕹️ Liberación de PS2, PS3 y PS4.
-      🕹️ Instalación de juegos.
-      🕹️ Limpieza interna y mantenimiento (si hace ruido o se calienta).
-
-      {También vendemos celulares e insumos|Además tenemos venta de celulares e insumos}. {Trabajos con garantía|Trabajamos con garantía} y entrega rápida.
-
-      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
-      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
-      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
-
-      {¡Consultanos!|¡Escribinos y coordinamos!|¡Te esperamos!} 🎄
-  - id: bateria-2026-12-01
-    activa: true
-    fecha: 2026-12-01        # Martes; grupo disponible desde 30/11 16:12 (si salió ssd-ram-2026-11-23)
-    hora: "11:37"
-    grupos: ["Grupo nuevo 3 (…2145)"]
-    imagenes: [bateria-2026-10-18.jpg]
-    texto: |
-      🔋 TIPS PARA QUE LA BATERÍA DEL CELU TE DURE MÁS 🔋
-
-      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo andan?} 👋 {Con el calor las baterías sufren más|En verano conviene cuidar más el celu|Unos consejos simples para el día a día}:
-
-      ✔️ No lo dejes cargando al sol ni debajo de la almohada.
-      ✔️ Usá un cargador en buen estado.
-      ✔️ Evitá jugar o usarlo mucho mientras carga.
-      ✔️ Si el pin de carga anda flojo, no lo fuerces.
-
-      {Si tu celu no carga bien, se apaga solo o tiene la pantalla rota|Si el celu ya no carga como antes|Si necesitás un arreglo}, {lo revisamos con garantía y entrega rápida|traelo y te decimos qué tiene}. También {vendemos celulares e insumos|tenemos venta de celulares e insumos}.
-
-      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
-      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
-      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
-
-  - id: virus-2026-12-02
-    activa: true
-    fecha: 2026-12-02        # Miercoles; grupo disponible desde 02/12 15:37 (si salió consolas-2026-11-25)
-    hora: "18:14"
-    grupos: ["Alguien Sabe!!! Tafi Viejo Ventas!!!"]
-    imagenes: [virus-2026-11-21.jpg]
-    texto: |
-      🛡️ ¿TU COMPU ANDA RARA? PUEDE TENER VIRUS 🛡️
-
-      {¡Hola a todos!|¡Buenas, vecinos!|¡Hola! ¿Qué tal?} 👋 {Prestá atención a estas señales|Fijate si te pasa alguna de estas cosas|Estas son algunas señales de alerta}:
-
-      🔸 Aparecen ventanas o publicidades que no abriste.
-      🔸 El navegador cambió de página de inicio solo.
-      🔸 La PC tarda mucho en prender o se tilda seguido.
-
-      {Revisamos tu equipo, lo dejamos limpio y, si hace falta, reinstalamos Windows y tus programas|Te ayudamos a dejarla segura y funcionando bien|La ponemos a punto para que la uses tranquilo}. {Muchas veces se resuelve por asistencia remota|También damos asistencia remota|Si no podés venir, vemos si se resuelve de forma remota}.
-
-      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
-      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
-      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
-
-  - id: general-2026-12-03
-    activa: true
-    fecha: 2026-12-03        # Jueves; grupo disponible desde 03/12 11:48 (si salió celulares-2026-11-26)
-    hora: "17:46"
-    grupos: ["Alguien sabe Yo se? Por un Tafi mejor"]
-    imagenes: [BannerPublicidad.jpg]
-    texto: |
-      🛠️ SERVICIO TÉCNICO DE COMPUTADORAS Y CONSOLAS 🛠️
-
-      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo va?} 👋 {¿Tenés una compu o una consola que necesita una mano?|¿Algo de tecnología que no anda como debería?|Antes de las fiestas, dejá tus equipos a punto.} {Te contamos lo que hacemos|Estos son nuestros servicios|Esto es lo que podemos hacer por vos}:
-
-      💻 Reparación y mantenimiento de PC, notebooks, netbooks y tablets.
-      🔓 Desbloqueo de contraseñas, patrones y cuentas.
-      🧹 Limpieza interna y optimización.
-      🎮 Liberación de PS2, PS3 y PS4, instalación de juegos y limpieza.
-
-      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
-      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
-      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
-
-      {¡Consultanos sin compromiso!|¡Te esperamos!|¡Escribinos y coordinamos!} 🙌
-
-  - id: ssd-ram-2026-12-04
-    activa: true
-    fecha: 2026-12-04        # Viernes; grupo disponible desde 04/12 13:26 (si salió virus-2026-11-27)
-    hora: "18:29"
-    grupos: ["Grupo nuevo 2 (…4801)"]
-    imagenes: [ssd-ram-2026-10-12.jpg]
-    texto: |
-      🚀 DALE UNA SEGUNDA VIDA A TU NOTEBOOK 🚀
-
-      {¡Hola a todos!|¡Buenas, vecinos!|¡Hola! ¿Cómo andan?} 👋 {¿Tu notebook tarda varios minutos en arrancar?|¿Se tilda cuando tenés el navegador y el Word abiertos?|¿Pensás que ya está para cambiarla?} {Muchas veces con una mejora vuelve a andar muy bien|Antes de comprar otra, consultanos|Puede que no haga falta cambiar la notebook}:
-
-      ➡️ Cambio de disco a SSD para que arranque y abra todo más rápido.
-      ➡️ Más memoria RAM para trabajar con varias cosas a la vez.
-      ➡️ Instalación de Windows y tus programas.
-
-      {Te decimos qué conviene según tu equipo|Revisamos tu compu y te explicamos las opciones|Te asesoramos sin vueltas}.
-
-      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
-      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
-      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
-
-  - id: windows-2026-12-05
-    activa: true
-    fecha: 2026-12-05        # Sabado; grupo disponible desde 05/12 16:41 (si salió limpieza-2026-11-28)
-    hora: "18:52"
-    grupos: ["Grupo nuevo 1 (…6047)"]
-    imagenes: [windows-2026-10-18.jpg]
-    texto: |
-      💻 FORMATEO, WINDOWS Y PROGRAMAS PARA TU PC 💻
-
-      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Qué tal?} 👋 {¿Necesitás formatear la compu?|¿Te falta algún programa para estudiar o trabajar?|¿Querés dejar la notebook como nueva?} {Nos encargamos de todo|Te dejamos el equipo listo para usar|Te configuramos la compu completa}:
-
-      ➡️ Instalación de Windows 7, 8, 10 y 11.
-      ➡️ Office, Acrobat Reader, Photoshop y Corel.
-      ➡️ Asistencia remota para consultas y configuraciones.
-      ➡️ PC, notebooks, netbooks y tablets.
-
-      {Si no podés acercarte, vemos si se resuelve a distancia|Hay cosas que se solucionan sin que salgas de tu casa|Consultanos y vemos la mejor opción para vos}.
-
-      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
-      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
-      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
 
   - id: limpieza-2026-12-07
     activa: true
@@ -424,7 +294,6 @@ publicaciones:
     hora: "12:17"
     grupos: ["Grupo nuevo 3 (…2145)"]
     imagenes: [limpieza-2026-11-18.jpg]
-    repetir_cada_dias: 7
     texto: |
       🔥 EN VERANO, TU NOTEBOOK TAMBIÉN SUFRE EL CALOR 🔥
 
@@ -446,7 +315,6 @@ publicaciones:
     hora: "17:52"
     grupos: ["Alguien Sabe!!! Tafi Viejo Ventas!!!"]
     imagenes: [ssd-ram-2026-10-12.jpg]
-    repetir_cada_dias: 7
     texto: |
       🚀 ANTES DE COMPRAR OTRA COMPU, MEJORÁ LA TUYA 🚀
 
@@ -468,7 +336,6 @@ publicaciones:
     hora: "11:24"
     grupos: ["Alguien sabe Yo se? Por un Tafi mejor"]
     imagenes: [fiestas-consolas-2026-12.jpg]
-    repetir_cada_dias: 7
     texto: |
       🎮 CONSOLAS LISTAS PARA LAS FIESTAS 🎮
 
@@ -492,7 +359,6 @@ publicaciones:
     hora: "16:33"
     grupos: ["Grupo nuevo 2 (…4801)"]
     imagenes: [servicios-celulares.jpg]
-    repetir_cada_dias: 7
     texto: |
       📱 ¿SE TE ROMPIÓ EL CELU? LO ARREGLAMOS 📱
 
@@ -515,7 +381,6 @@ publicaciones:
     hora: "12:08"
     grupos: ["Grupo nuevo 1 (…6047)"]
     imagenes: [fin-de-anio-2026-12.jpg]
-    repetir_cada_dias: 7
     texto: |
       🛠️ CERRÁ EL AÑO CON TUS EQUIPOS A PUNTO 🛠️
 
@@ -538,7 +403,6 @@ publicaciones:
     hora: "10:46"
     grupos: ["FERIA AMERICANA TAFI VIEJO"]
     imagenes: [netbook-2026-10-12.jpg]
-    repetir_cada_dias: 7
     texto: |
       🔓 DESBLOQUEO DE NETBOOKS G1 A G15 🔓
 
@@ -553,3 +417,591 @@ publicaciones:
       📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
       💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito}
       📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+  - id: remota-2027-01-03
+    activa: true
+    fecha: 2027-01-03        # Domingo
+    hora: "11:23"
+    grupos: ["Grupo nuevo 3 (…2145)"]
+    imagenes: [remota-2027-01.jpg]
+    texto: |
+      💻 ASISTENCIA REMOTA PARA TU COMPU 💻
+
+      {¡Hola, vecinos!|¡Buenas, gente de Tafí!|¡Hola! ¿Cómo empezaron el año?} 👋 {¿Necesitás instalar un programa y no sabés cómo?|¿Se te desconfiguró algo en la PC y estás de vacaciones?|¿Tenés un problemita con la compu y no podés traerla?} {Muchas cosas se pueden resolver a distancia|En muchos casos lo solucionamos sin que salgas de tu casa|Te ayudamos por conexión remota}:
+
+      ✅ Instalación de Office, Acrobat Reader y otros programas.
+      ✅ Configuración y problemas comunes de Windows.
+      ✅ {Revisión del equipo y consejos|Diagnóstico para saber si conviene traerla al taller}.
+
+      {Si hace falta, la revisamos en el local|Y si el problema es de hardware, te la reparamos en el taller} con garantía.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos sin compromiso!|¡Escribinos y lo vemos!|¡Te esperamos!} 🙌
+      #TafíViejo #ServicioTécnico
+
+  - id: calor-2027-01-04
+    activa: true
+    fecha: 2027-01-04        # Lunes
+    hora: "17:41"
+    grupos: ["Alguien Sabe!!! Tafi Viejo Ventas!!!"]
+    imagenes: [calor-2027-01.jpg]
+    texto: |
+      🔥 ¿TU NOTEBOOK SE CALIENTA CON ESTE CALOR? 🔥
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola, Tafí!} {Con las temperaturas de enero|Con este calorcito de verano|En pleno verano tucumano} {las compus sufren|los equipos trabajan al límite|las notebooks se recalientan más fácil}. {Algunas señales de alerta|Fijate si te pasa esto|Prestá atención a estas señales}:
+
+      🌡️ El ventilador hace mucho ruido o no para nunca.
+      🌡️ Se pone lenta o se apaga sola.
+      🌡️ Quema en la parte de abajo o en el teclado.
+
+      {Casi siempre se soluciona con|La solución suele ser} una limpieza interna y cambio de pasta térmica. {También lo hacemos en PC y consolas|Hacemos lo mismo con PC de escritorio y consolas}. {Trabajos con garantía|Trabajamos con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡No esperes a que se apague!|¡Traela y la dejamos fresquita!} 😉
+      #TafíViejo #Notebooks
+
+  - id: netbook-2027-01-05
+    activa: true
+    fecha: 2027-01-05        # Martes
+    hora: "10:52"
+    grupos: ["Alguien sabe Yo se? Por un Tafi mejor"]
+    imagenes: [netbook-2026-10-12.jpg]
+    texto: |
+      🎒 DESBLOQUEO DE NETBOOKS G1 A G15 🎒
+
+      {¡Hola, vecinos!|¡Buenas, gente!|¡Hola! ¿Cómo andan?} {¿Quedó guardada la netbook del colegio y ahora está bloqueada?|¿La netbook escolar pide un certificado o no arranca?|¿Tenés una netbook del gobierno trabada en un cartel?} {Aprovechá las vacaciones para dejarla lista|Este es el mejor momento para arreglarla, antes de que empiecen las clases|Tenela lista con tiempo para marzo}:
+
+      ✔️ Desbloqueo de netbooks G1 a G15.
+      ✔️ Instalación de Windows y programas para estudiar.
+      ✔️ Limpieza y {mantenimiento|puesta a punto}.
+
+      {Trabajos con garantía y entrega rápida|Entrega rápida y con garantía}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y coordinamos!|¡Te esperamos!} 📚
+      #TafíViejo #Netbooks
+
+  - id: windows-2027-01-06
+    activa: true
+    fecha: 2027-01-06        # Miércoles
+    hora: "16:18"
+    grupos: ["Grupo nuevo 2 (…4801)"]
+    imagenes: [windows-2026-10-18.jpg]
+    texto: |
+      🪟 INSTALACIÓN DE WINDOWS Y PROGRAMAS 🪟
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola, gente de Tafí!} {¿La compu tarda una eternidad en prender?|¿Windows se traba o te muestra errores a cada rato?|¿Arrancás el año con la PC lenta?} {Empezá el 2027 con la compu como nueva|Dejala funcionando bien para todo el año|Te la dejamos lista para trabajar o estudiar}:
+
+      ✅ Instalación de Windows 7, 8, 10 y 11.
+      ✅ Office, Acrobat Reader, Photoshop y Corel.
+      ✅ {Respaldo de tus archivos importantes antes de empezar|Cuidamos tus fotos y documentos}.
+
+      {Si querés que vuele, también hacemos mejoras con SSD y RAM|Y si la querés más rápida, consultá por las mejoras con SSD}. {Trabajos con garantía|Con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos!|¡Te esperamos!} 💻
+      #TafíViejo #Windows
+
+  - id: celulares-2027-01-07
+    activa: true
+    fecha: 2027-01-07        # Jueves
+    hora: "12:36"
+    grupos: ["Grupo nuevo 1 (…6047)"]
+    imagenes: [servicios-celulares.jpg]
+    texto: |
+      📱 REPARACIÓN DE CELULARES EN TAFÍ VIEJO 📱
+
+      {¡Hola, vecinos!|¡Buenas, gente!|¡Hola! ¿Cómo va el verano?} {¿Se te cayó el celu en la pileta o en las vacaciones?|¿Se te rompió la pantalla?|¿El celular no carga o quedó bloqueado?} {Lo solucionamos rápido|Tiene arreglo|Te lo dejamos funcionando}:
+
+      🔧 Cambio de módulos y vidrios.
+      🔧 Reparación de pin de carga.
+      🔧 Software y desbloqueo de patrón de seguridad.
+      🔧 Desbloqueo de banda negativa.
+
+      {También vendemos celulares e insumos|Además tenemos venta de celulares e insumos}. {Trabajos con garantía y entrega rápida|Entrega rápida y con garantía}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y te pasamos info!|¡Te esperamos!} 🙌
+      #TafíViejo #Celulares
+
+  - id: consolas-2027-01-08
+    activa: true
+    fecha: 2027-01-08        # Viernes
+    hora: "18:07"
+    grupos: ["FERIA AMERICANA TAFI VIEJO"]
+    imagenes: [consolas-2026-10-05.jpg]
+    texto: |
+      🎮 CONSOLAS A PUNTO PARA LAS VACACIONES 🎮
+
+      {¡Hola, vecinos!|¡Buenas, gamers de Tafí!|¡Hola a todos!} {¿Los chicos están de vacaciones y quieren jugar?|¿La Play se calienta o hace ruido con el calor?|¿Querés sumar juegos nuevos a tu consola?} {Te la dejamos lista|Nos encargamos nosotros|La ponemos a punto}:
+
+      🕹️ Liberación de PS2, PS3 y PS4.
+      🕹️ Instalación de juegos.
+      🕹️ Mantenimiento y limpieza interna.
+
+      {Con el calor, una limpieza ayuda a que no se recaliente|En verano conviene limpiarla para que no se tilde}. {Trabajos con garantía|Trabajamos con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y coordinamos!|¡A jugar!} 😎
+      #TafíViejo #Consolas
+
+  - id: celulares-2027-01-11
+    activa: true
+    fecha: 2027-01-11        # Lunes
+    hora: "13:12"
+    grupos: ["Grupo nuevo 3 (…2145)"]
+    imagenes: [servicios-celulares.jpg]
+    texto: |
+      📱 REPARACIÓN DE CELULARES EN TAFÍ VIEJO 📱
+
+      {¡Hola, vecinos!|¡Buenas, gente!|¡Hola! ¿Cómo va el verano?} {¿Se te cayó el celu en la pileta o en las vacaciones?|¿Se te rompió la pantalla?|¿El celular no carga o quedó bloqueado?} {Lo solucionamos rápido|Tiene arreglo|Te lo dejamos funcionando}:
+
+      🔧 Cambio de módulos y vidrios.
+      🔧 Reparación de pin de carga.
+      🔧 Software y desbloqueo de patrón de seguridad.
+      🔧 Desbloqueo de banda negativa.
+
+      {También vendemos celulares e insumos|Además tenemos venta de celulares e insumos}. {Trabajos con garantía y entrega rápida|Entrega rápida y con garantía}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y te pasamos info!|¡Te esperamos!} 🙌
+      #TafíViejo #Celulares
+
+  - id: consolas-2027-01-12
+    activa: true
+    fecha: 2027-01-12        # Martes
+    hora: "18:26"
+    grupos: ["Alguien Sabe!!! Tafi Viejo Ventas!!!"]
+    imagenes: [consolas-2026-10-05.jpg]
+    texto: |
+      🎮 CONSOLAS A PUNTO PARA LAS VACACIONES 🎮
+
+      {¡Hola, vecinos!|¡Buenas, gamers de Tafí!|¡Hola a todos!} {¿Los chicos están de vacaciones y quieren jugar?|¿La Play se calienta o hace ruido con el calor?|¿Querés sumar juegos nuevos a tu consola?} {Te la dejamos lista|Nos encargamos nosotros|La ponemos a punto}:
+
+      🕹️ Liberación de PS2, PS3 y PS4.
+      🕹️ Instalación de juegos.
+      🕹️ Mantenimiento y limpieza interna.
+
+      {Con el calor, una limpieza ayuda a que no se recaliente|En verano conviene limpiarla para que no se tilde}. {Trabajos con garantía|Trabajamos con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y coordinamos!|¡A jugar!} 😎
+      #TafíViejo #Consolas
+
+  - id: calor-2027-01-13
+    activa: true
+    fecha: 2027-01-13        # Miércoles
+    hora: "11:44"
+    grupos: ["Alguien sabe Yo se? Por un Tafi mejor"]
+    imagenes: [calor-2027-01.jpg]
+    texto: |
+      🔥 ¿TU NOTEBOOK SE CALIENTA CON ESTE CALOR? 🔥
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola, Tafí!} {Con las temperaturas de enero|Con este calorcito de verano|En pleno verano tucumano} {las compus sufren|los equipos trabajan al límite|las notebooks se recalientan más fácil}. {Algunas señales de alerta|Fijate si te pasa esto|Prestá atención a estas señales}:
+
+      🌡️ El ventilador hace mucho ruido o no para nunca.
+      🌡️ Se pone lenta o se apaga sola.
+      🌡️ Quema en la parte de abajo o en el teclado.
+
+      {Casi siempre se soluciona con|La solución suele ser} una limpieza interna y cambio de pasta térmica. {También lo hacemos en PC y consolas|Hacemos lo mismo con PC de escritorio y consolas}. {Trabajos con garantía|Trabajamos con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡No esperes a que se apague!|¡Traela y la dejamos fresquita!} 😉
+      #TafíViejo #Notebooks
+
+  - id: remota-2027-01-14
+    activa: true
+    fecha: 2027-01-14        # Jueves
+    hora: "15:09"
+    grupos: ["Grupo nuevo 2 (…4801)"]
+    imagenes: [remota-2027-01.jpg]
+    texto: |
+      💻 ASISTENCIA REMOTA PARA TU COMPU 💻
+
+      {¡Hola, vecinos!|¡Buenas, gente de Tafí!|¡Hola! ¿Cómo empezaron el año?} 👋 {¿Necesitás instalar un programa y no sabés cómo?|¿Se te desconfiguró algo en la PC y estás de vacaciones?|¿Tenés un problemita con la compu y no podés traerla?} {Muchas cosas se pueden resolver a distancia|En muchos casos lo solucionamos sin que salgas de tu casa|Te ayudamos por conexión remota}:
+
+      ✅ Instalación de Office, Acrobat Reader y otros programas.
+      ✅ Configuración y problemas comunes de Windows.
+      ✅ {Revisión del equipo y consejos|Diagnóstico para saber si conviene traerla al taller}.
+
+      {Si hace falta, la revisamos en el local|Y si el problema es de hardware, te la reparamos en el taller} con garantía.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos sin compromiso!|¡Escribinos y lo vemos!|¡Te esperamos!} 🙌
+      #TafíViejo #ServicioTécnico
+
+  - id: ssd-ram-2027-01-15
+    activa: true
+    fecha: 2027-01-15        # Viernes
+    hora: "10:33"
+    grupos: ["Grupo nuevo 1 (…6047)"]
+    imagenes: [ssd-ram-2026-10-12.jpg]
+    texto: |
+      ⚡ MEJORÁ TU COMPU CON SSD Y RAM ⚡
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo andan?} {¿Tu notebook tarda minutos en arrancar?|¿Pensás que tu compu ya no da más?|¿Se traba cuando abrís varios programas?} {Antes de comprar una nueva, probá con una mejora|Muchas veces no hace falta cambiarla|Con una mejora puede rendir como nueva}:
+
+      🚀 Disco SSD: prende en segundos y todo abre más rápido.
+      🚀 Memoria RAM: más programas abiertos sin trabarse.
+      🚀 {Pasamos tus archivos y dejamos todo instalado|Copiamos tus datos al disco nuevo}.
+
+      {Te asesoramos según tu equipo|Te decimos qué le conviene a tu PC o notebook}. {Trabajos con garantía|Con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos!|¡Te esperamos!} 💪
+      #TafíViejo #ServicioTécnico
+
+  - id: windows-2027-01-16
+    activa: true
+    fecha: 2027-01-16        # Sábado
+    hora: "17:22"
+    grupos: ["FERIA AMERICANA TAFI VIEJO"]
+    imagenes: [windows-2026-10-18.jpg]
+    texto: |
+      🪟 INSTALACIÓN DE WINDOWS Y PROGRAMAS 🪟
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola, gente de Tafí!} {¿La compu tarda una eternidad en prender?|¿Windows se traba o te muestra errores a cada rato?|¿Arrancás el año con la PC lenta?} {Empezá el 2027 con la compu como nueva|Dejala funcionando bien para todo el año|Te la dejamos lista para trabajar o estudiar}:
+
+      ✅ Instalación de Windows 7, 8, 10 y 11.
+      ✅ Office, Acrobat Reader, Photoshop y Corel.
+      ✅ {Respaldo de tus archivos importantes antes de empezar|Cuidamos tus fotos y documentos}.
+
+      {Si querés que vuele, también hacemos mejoras con SSD y RAM|Y si la querés más rápida, consultá por las mejoras con SSD}. {Trabajos con garantía|Con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos!|¡Te esperamos!} 💻
+      #TafíViejo #Windows
+
+  - id: calor-2027-01-19
+    activa: true
+    fecha: 2027-01-19        # Martes
+    hora: "16:51"
+    grupos: ["Grupo nuevo 3 (…2145)"]
+    imagenes: [calor-2027-01.jpg]
+    texto: |
+      🔥 ¿TU NOTEBOOK SE CALIENTA CON ESTE CALOR? 🔥
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola, Tafí!} {Con las temperaturas de enero|Con este calorcito de verano|En pleno verano tucumano} {las compus sufren|los equipos trabajan al límite|las notebooks se recalientan más fácil}. {Algunas señales de alerta|Fijate si te pasa esto|Prestá atención a estas señales}:
+
+      🌡️ El ventilador hace mucho ruido o no para nunca.
+      🌡️ Se pone lenta o se apaga sola.
+      🌡️ Quema en la parte de abajo o en el teclado.
+
+      {Casi siempre se soluciona con|La solución suele ser} una limpieza interna y cambio de pasta térmica. {También lo hacemos en PC y consolas|Hacemos lo mismo con PC de escritorio y consolas}. {Trabajos con garantía|Trabajamos con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡No esperes a que se apague!|¡Traela y la dejamos fresquita!} 😉
+      #TafíViejo #Notebooks
+
+  - id: remota-2027-01-20
+    activa: true
+    fecha: 2027-01-20        # Miércoles
+    hora: "12:14"
+    grupos: ["Alguien Sabe!!! Tafi Viejo Ventas!!!"]
+    imagenes: [remota-2027-01.jpg]
+    texto: |
+      💻 ASISTENCIA REMOTA PARA TU COMPU 💻
+
+      {¡Hola, vecinos!|¡Buenas, gente de Tafí!|¡Hola! ¿Cómo empezaron el año?} 👋 {¿Necesitás instalar un programa y no sabés cómo?|¿Se te desconfiguró algo en la PC y estás de vacaciones?|¿Tenés un problemita con la compu y no podés traerla?} {Muchas cosas se pueden resolver a distancia|En muchos casos lo solucionamos sin que salgas de tu casa|Te ayudamos por conexión remota}:
+
+      ✅ Instalación de Office, Acrobat Reader y otros programas.
+      ✅ Configuración y problemas comunes de Windows.
+      ✅ {Revisión del equipo y consejos|Diagnóstico para saber si conviene traerla al taller}.
+
+      {Si hace falta, la revisamos en el local|Y si el problema es de hardware, te la reparamos en el taller} con garantía.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos sin compromiso!|¡Escribinos y lo vemos!|¡Te esperamos!} 🙌
+      #TafíViejo #ServicioTécnico
+
+  - id: ssd-ram-2027-01-21
+    activa: true
+    fecha: 2027-01-21        # Jueves
+    hora: "17:38"
+    grupos: ["Alguien sabe Yo se? Por un Tafi mejor"]
+    imagenes: [ssd-ram-2026-10-12.jpg]
+    texto: |
+      ⚡ MEJORÁ TU COMPU CON SSD Y RAM ⚡
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo andan?} {¿Tu notebook tarda minutos en arrancar?|¿Pensás que tu compu ya no da más?|¿Se traba cuando abrís varios programas?} {Antes de comprar una nueva, probá con una mejora|Muchas veces no hace falta cambiarla|Con una mejora puede rendir como nueva}:
+
+      🚀 Disco SSD: prende en segundos y todo abre más rápido.
+      🚀 Memoria RAM: más programas abiertos sin trabarse.
+      🚀 {Pasamos tus archivos y dejamos todo instalado|Copiamos tus datos al disco nuevo}.
+
+      {Te asesoramos según tu equipo|Te decimos qué le conviene a tu PC o notebook}. {Trabajos con garantía|Con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos!|¡Te esperamos!} 💪
+      #TafíViejo #ServicioTécnico
+
+  - id: netbook-2027-01-22
+    activa: true
+    fecha: 2027-01-22        # Viernes
+    hora: "11:06"
+    grupos: ["Grupo nuevo 2 (…4801)"]
+    imagenes: [netbook-2026-10-12.jpg]
+    texto: |
+      🎒 DESBLOQUEO DE NETBOOKS G1 A G15 🎒
+
+      {¡Hola, vecinos!|¡Buenas, gente!|¡Hola! ¿Cómo andan?} {¿Quedó guardada la netbook del colegio y ahora está bloqueada?|¿La netbook escolar pide un certificado o no arranca?|¿Tenés una netbook del gobierno trabada en un cartel?} {Aprovechá las vacaciones para dejarla lista|Este es el mejor momento para arreglarla, antes de que empiecen las clases|Tenela lista con tiempo para marzo}:
+
+      ✔️ Desbloqueo de netbooks G1 a G15.
+      ✔️ Instalación de Windows y programas para estudiar.
+      ✔️ Limpieza y {mantenimiento|puesta a punto}.
+
+      {Trabajos con garantía y entrega rápida|Entrega rápida y con garantía}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y coordinamos!|¡Te esperamos!} 📚
+      #TafíViejo #Netbooks
+
+  - id: consolas-2027-01-23
+    activa: true
+    fecha: 2027-01-23        # Sábado
+    hora: "14:47"
+    grupos: ["Grupo nuevo 1 (…6047)"]
+    imagenes: [consolas-2026-10-05.jpg]
+    texto: |
+      🎮 CONSOLAS A PUNTO PARA LAS VACACIONES 🎮
+
+      {¡Hola, vecinos!|¡Buenas, gamers de Tafí!|¡Hola a todos!} {¿Los chicos están de vacaciones y quieren jugar?|¿La Play se calienta o hace ruido con el calor?|¿Querés sumar juegos nuevos a tu consola?} {Te la dejamos lista|Nos encargamos nosotros|La ponemos a punto}:
+
+      🕹️ Liberación de PS2, PS3 y PS4.
+      🕹️ Instalación de juegos.
+      🕹️ Mantenimiento y limpieza interna.
+
+      {Con el calor, una limpieza ayuda a que no se recaliente|En verano conviene limpiarla para que no se tilde}. {Trabajos con garantía|Trabajamos con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y coordinamos!|¡A jugar!} 😎
+      #TafíViejo #Consolas
+
+  - id: celulares-2027-01-24
+    activa: true
+    fecha: 2027-01-24        # Domingo
+    hora: "10:58"
+    grupos: ["FERIA AMERICANA TAFI VIEJO"]
+    imagenes: [servicios-celulares.jpg]
+    texto: |
+      📱 REPARACIÓN DE CELULARES EN TAFÍ VIEJO 📱
+
+      {¡Hola, vecinos!|¡Buenas, gente!|¡Hola! ¿Cómo va el verano?} {¿Se te cayó el celu en la pileta o en las vacaciones?|¿Se te rompió la pantalla?|¿El celular no carga o quedó bloqueado?} {Lo solucionamos rápido|Tiene arreglo|Te lo dejamos funcionando}:
+
+      🔧 Cambio de módulos y vidrios.
+      🔧 Reparación de pin de carga.
+      🔧 Software y desbloqueo de patrón de seguridad.
+      🔧 Desbloqueo de banda negativa.
+
+      {También vendemos celulares e insumos|Además tenemos venta de celulares e insumos}. {Trabajos con garantía y entrega rápida|Entrega rápida y con garantía}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y te pasamos info!|¡Te esperamos!} 🙌
+      #TafíViejo #Celulares
+
+  - id: netbook-2027-01-27
+    activa: true
+    fecha: 2027-01-27        # Miércoles
+    hora: "12:29"
+    grupos: ["Grupo nuevo 3 (…2145)"]
+    imagenes: [netbook-2026-10-12.jpg]
+    repetir_cada_dias: 7
+    texto: |
+      🎒 DESBLOQUEO DE NETBOOKS G1 A G15 🎒
+
+      {¡Hola, vecinos!|¡Buenas, gente!|¡Hola! ¿Cómo andan?} {¿Quedó guardada la netbook del colegio y ahora está bloqueada?|¿La netbook escolar pide un certificado o no arranca?|¿Tenés una netbook del gobierno trabada en un cartel?} {Aprovechá las vacaciones para dejarla lista|Este es el mejor momento para arreglarla, antes de que empiecen las clases|Tenela lista con tiempo para marzo}:
+
+      ✔️ Desbloqueo de netbooks G1 a G15.
+      ✔️ Instalación de Windows y programas para estudiar.
+      ✔️ Limpieza y {mantenimiento|puesta a punto}.
+
+      {Trabajos con garantía y entrega rápida|Entrega rápida y con garantía}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y coordinamos!|¡Te esperamos!} 📚
+      #TafíViejo #Netbooks
+
+  - id: general-2027-01-28
+    activa: true
+    fecha: 2027-01-28        # Jueves
+    hora: "16:43"
+    grupos: ["Alguien Sabe!!! Tafi Viejo Ventas!!!"]
+    imagenes: [BannerPublicidad.jpg]
+    repetir_cada_dias: 7
+    texto: |
+      🛠️ SERVICIO TÉCNICO DE PC, NOTEBOOKS Y CONSOLAS 🛠️
+
+      {¡Hola, vecinos!|¡Buenas, gente de Tafí!|¡Hola a todos!} {Arrancamos el 2027 con todo|Seguimos atendiendo en enero|Estamos trabajando todo el verano} {para que tus equipos funcionen bien|para ayudarte con tu compu, celu o consola}:
+
+      💻 Reparación y mantenimiento de PC, notebooks, netbooks y tablets.
+      💻 Instalación de Windows y programas.
+      💻 Desbloqueo de contraseñas, patrones y cuentas.
+      🎮 Liberación de PS2, PS3, PS4 e instalación de juegos.
+      📱 Reparación y venta de celulares e insumos.
+
+      {Trabajos con garantía y entrega rápida|Entrega rápida y con garantía}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos!|¡Te esperamos!} 🙌
+      #TafíViejo #ServicioTécnico
+
+  - id: windows-2027-01-29
+    activa: true
+    fecha: 2027-01-29        # Viernes
+    hora: "11:17"
+    grupos: ["Alguien sabe Yo se? Por un Tafi mejor"]
+    imagenes: [windows-2026-10-18.jpg]
+    repetir_cada_dias: 7
+    texto: |
+      🪟 INSTALACIÓN DE WINDOWS Y PROGRAMAS 🪟
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola, gente de Tafí!} {¿La compu tarda una eternidad en prender?|¿Windows se traba o te muestra errores a cada rato?|¿Arrancás el año con la PC lenta?} {Empezá el 2027 con la compu como nueva|Dejala funcionando bien para todo el año|Te la dejamos lista para trabajar o estudiar}:
+
+      ✅ Instalación de Windows 7, 8, 10 y 11.
+      ✅ Office, Acrobat Reader, Photoshop y Corel.
+      ✅ {Respaldo de tus archivos importantes antes de empezar|Cuidamos tus fotos y documentos}.
+
+      {Si querés que vuele, también hacemos mejoras con SSD y RAM|Y si la querés más rápida, consultá por las mejoras con SSD}. {Trabajos con garantía|Con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos!|¡Te esperamos!} 💻
+      #TafíViejo #Windows
+
+  - id: clases-2027-01-30
+    activa: true
+    fecha: 2027-01-30        # Sábado
+    hora: "18:02"
+    grupos: ["Grupo nuevo 2 (…4801)"]
+    imagenes: [clases-2027-01.jpg]
+    repetir_cada_dias: 7
+    texto: |
+      🎒 VUELTA A CLASES: DEJÁ LA COMPU LISTA 🎒
+
+      {¡Hola, vecinos!|¡Buenas, familias de Tafí!|¡Hola a todos!} {Se acerca marzo|Falta poco para la vuelta a clases|Las vacaciones se terminan} y {conviene no dejar todo para último momento|es mejor tener la compu lista con tiempo|después todos traen la compu juntos}. {Te la ponemos a punto|Revisamos tu equipo}:
+
+      ✔️ Limpieza interna y cambio de pasta térmica.
+      ✔️ Desbloqueo de netbooks G1 a G15.
+      ✔️ Windows, Office y programas para estudiar.
+      ✔️ Mejoras con SSD y RAM para que ande más rápido.
+
+      {Trabajos con garantía y entrega rápida|Entrega rápida y con garantía}.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos y coordinamos!|¡Te esperamos!} 📚
+      #TafíViejo #VueltaAClases
+
+  - id: remota-2027-01-31
+    activa: true
+    fecha: 2027-01-31        # Domingo
+    hora: "13:35"
+    grupos: ["Grupo nuevo 1 (…6047)"]
+    imagenes: [remota-2027-01.jpg]
+    repetir_cada_dias: 7
+    texto: |
+      💻 ASISTENCIA REMOTA PARA TU COMPU 💻
+
+      {¡Hola, vecinos!|¡Buenas, gente de Tafí!|¡Hola! ¿Cómo empezaron el año?} 👋 {¿Necesitás instalar un programa y no sabés cómo?|¿Se te desconfiguró algo en la PC y estás de vacaciones?|¿Tenés un problemita con la compu y no podés traerla?} {Muchas cosas se pueden resolver a distancia|En muchos casos lo solucionamos sin que salgas de tu casa|Te ayudamos por conexión remota}:
+
+      ✅ Instalación de Office, Acrobat Reader y otros programas.
+      ✅ Configuración y problemas comunes de Windows.
+      ✅ {Revisión del equipo y consejos|Diagnóstico para saber si conviene traerla al taller}.
+
+      {Si hace falta, la revisamos en el local|Y si el problema es de hardware, te la reparamos en el taller} con garantía.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos sin compromiso!|¡Escribinos y lo vemos!|¡Te esperamos!} 🙌
+      #TafíViejo #ServicioTécnico
+
+  - id: ssd-ram-2027-02-01
+    activa: true
+    fecha: 2027-02-01        # Lunes
+    hora: "15:56"
+    grupos: ["FERIA AMERICANA TAFI VIEJO"]
+    imagenes: [ssd-ram-2026-10-12.jpg]
+    repetir_cada_dias: 7
+    texto: |
+      ⚡ MEJORÁ TU COMPU CON SSD Y RAM ⚡
+
+      {¡Hola, vecinos!|¡Buenas a todos!|¡Hola! ¿Cómo andan?} {¿Tu notebook tarda minutos en arrancar?|¿Pensás que tu compu ya no da más?|¿Se traba cuando abrís varios programas?} {Antes de comprar una nueva, probá con una mejora|Muchas veces no hace falta cambiarla|Con una mejora puede rendir como nueva}:
+
+      🚀 Disco SSD: prende en segundos y todo abre más rápido.
+      🚀 Memoria RAM: más programas abiertos sin trabarse.
+      🚀 {Pasamos tus archivos y dejamos todo instalado|Copiamos tus datos al disco nuevo}.
+
+      {Te asesoramos según tu equipo|Te decimos qué le conviene a tu PC o notebook}. {Trabajos con garantía|Con garantía} y entrega rápida.
+
+      📍 {Estamos en|Nos encontrás en|Te esperamos en} Monteagudo 1140, Tafí Viejo
+      💳 {Recibimos tarjetas de crédito|Aceptamos tarjetas de crédito|Podés pagar con tarjeta de crédito}
+      📲 {WhatsApp|Consultas por WhatsApp|Escribinos al WhatsApp}: 381 649-6790
+
+      {¡Consultanos!|¡Escribinos!|¡Te esperamos!} 💪
+      #TafíViejo #ServicioTécnico
