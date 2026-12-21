@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 19/12/2026 11:41 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 21/12/2026 10:09 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** bd50c8b (19/12 00:09)
-- **Publicaciones hoy:** 1/3
-- **Últimos 7 días:** 4 publicada, 2 vencida
+- **Versión del agente:** 675d301 (19/12 11:42)
+- **Publicaciones hoy:** 0/3
+- **Últimos 7 días:** 2 publicada, 2 vencida
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 20/12 17:16 | consolas-2026-12-20 | Grupo nuevo 2 (…4801) |
 | 21/12 13:58 | limpieza-2026-12-21 | Grupo nuevo 1 (…6047) |
 | 22/12 10:42 | virus-2026-12-22 | FERIA AMERICANA TAFI VIEJO |
 | 26/12 12:17 | limpieza-2026-12-26 | Grupo nuevo 3 (…2145) |
@@ -58,7 +57,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-17 17:57:28 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-17 21:56:29 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
 - `2026-12-17 22:11:06 WARNING  Telegram: Bad Gateway`
 - `2026-12-18 09:53:53 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
@@ -68,3 +66,4 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-19 01:53:58 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-19 05:54:03 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
 - `2026-12-19 09:05:56 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
+- `2026-12-19 17:45:43 WARNING  Telegram: Sin conexión con Telegram: <urlopen error _ssl.c:983: The handshake operation timed out>`
