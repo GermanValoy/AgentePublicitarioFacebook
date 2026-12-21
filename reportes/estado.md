@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 21/12/2026 10:09 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 21/12/2026 14:08 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 675d301 (19/12 11:42)
-- **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 2 publicada, 2 vencida
+- **Versión del agente:** 38a3196 (21/12 10:09)
+- **Publicaciones hoy:** 1/3
+- **Últimos 7 días:** 3 publicada, 3 vencida
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 21/12 13:58 | limpieza-2026-12-21 | Grupo nuevo 1 (…6047) |
 | 22/12 10:42 | virus-2026-12-22 | FERIA AMERICANA TAFI VIEJO |
 | 26/12 12:17 | limpieza-2026-12-26 | Grupo nuevo 3 (…2145) |
 | 27/12 17:52 | ssd-2026-12-27 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
@@ -21,6 +20,9 @@ _Actualizado: 21/12/2026 10:09 (America/Argentina/Tucuman). Si esta fecha tiene 
 | 29/12 16:33 | celulares-2026-12-29 | Grupo nuevo 2 (…4801) |
 | 30/12 12:08 | general-2026-12-30 | Grupo nuevo 1 (…6047) |
 | 31/12 10:46 | netbook-2026-12-31 | FERIA AMERICANA TAFI VIEJO |
+| 03/01 11:23 | remota-2027-01-03 | Grupo nuevo 3 (…2145) |
+| 04/01 17:41 | calor-2027-01-04 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
+| 05/01 10:52 | netbook-2027-01-05 | Alguien sabe Yo se? Por un Tafi mejor |
 
 ## Desde cuándo se puede publicar en cada grupo
 
@@ -31,7 +33,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | FERIA AMERICANA TAFI VIEJO | 07/12 17:27 | 14/12 17:27 | todos |
 | Alguien Sabe!!! Tafi Viejo Ventas!!! | 18/12 13:05 | 25/12 13:05 | todos |
 | Alguien sabe Yo se? Por un Tafi mejor | 19/12 11:40 | 26/12 11:40 | todos |
-| Grupo nuevo 1 (…6047) | 13/12 13:37 | 20/12 13:37 | todos |
+| Grupo nuevo 1 (…6047) | 21/12 14:07 | 28/12 14:07 | todos |
 | Grupo nuevo 2 (…4801) | 12/12 18:54 | 19/12 18:54 | todos |
 | Grupo nuevo 3 (…2145) | 09/12 12:26 | 16/12 12:26 | todos |
 
@@ -39,6 +41,8 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 | Fecha | Estado | Publicación | Grupo | Detalle |
 |---|---|---|---|---|
+| 21/12 14:07 | publicada | limpieza-2026-12-21 | Grupo nuevo 1 (…6047) | Publicada automáticamente / captura: 20261221-140730-publicada.png |
+| 21/12 10:09 | vencida | consolas-2026-12-20 | Grupo nuevo 2 (…4801) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 | 19/12 11:40 | publicada | celulares-2026-12-19 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261219-114039-publicada.png |
 | 18/12 13:05 | publicada | netbook-2026-12-18 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Publicada automáticamente / captura: 20261218-130551-publicada.png |
 | 18/12 04:13 | vencida | windows-2026-12-17 | Grupo nuevo 3 (…2145) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
@@ -52,8 +56,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | 07/12 17:27 | publicada | limpieza-2026-12-07 | FERIA AMERICANA TAFI VIEJO | Publicada automáticamente / captura: 20261207-172735-publicada.png |
 | 06/12 06:56 | vencida | windows-2026-12-05 | Grupo nuevo 1 (…6047) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 | 04/12 19:21 | publicada | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) | Publicada automáticamente / captura: 20261204-192134-publicada.png |
-| 04/12 19:10 | error_navegador | ssd-ram-2026-12-04 | Grupo nuevo 2 (…4801) | Error inesperado: no se abrió la ventana «Crear publicación» con el cuadro para escribir / captura: 20261204-191023-erro |
-| 03/12 18:02 | publicada | general-2026-12-03 | Alguien sabe Yo se? Por un Tafi mejor | Publicada automáticamente / captura: 20261203-180247-publicada.png |
 
 ## Avisos y errores recientes del registro
 
