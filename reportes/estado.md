@@ -1,12 +1,12 @@
 # Estado del agente
 
-_Actualizado: 21/12/2026 14:08 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 22/12/2026 00:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 38a3196 (21/12 10:09)
-- **Publicaciones hoy:** 1/3
+- **Versión del agente:** 6fbb4e1 (21/12 14:09)
+- **Publicaciones hoy:** 0/3
 - **Últimos 7 días:** 3 publicada, 3 vencida
 
 ## Próximas programadas
@@ -59,8 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-17 21:56:29 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
-- `2026-12-17 22:11:06 WARNING  Telegram: Bad Gateway`
 - `2026-12-18 09:53:53 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-18 11:11:06 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-18 22:10:55 WARNING  Telegram: Too Many Requests: retry after 5`
@@ -69,3 +67,5 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-19 05:54:03 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
 - `2026-12-19 09:05:56 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
 - `2026-12-19 17:45:43 WARNING  Telegram: Sin conexión con Telegram: <urlopen error _ssl.c:983: The handshake operation timed out>`
+- `2026-12-21 21:54:04 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10065] Se ha intentado una operación de socket en un host no accesible>`
+- `2026-12-21 22:11:48 WARNING  Telegram: Sin conexión con Telegram: The read operation timed out`
