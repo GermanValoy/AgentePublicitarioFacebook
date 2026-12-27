@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 24/12/2026 20:21 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 27/12/2026 04:53 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 1536e80 (24/12 19:31)
+- **Versión del agente:** b37c75f (24/12 20:21)
 - **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 4 publicada, 2 vencida
+- **Últimos 7 días:** 2 publicada, 1 vencida
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 26/12 12:17 | limpieza-2026-12-26 | Grupo nuevo 3 (…2145) |
 | 27/12 17:52 | ssd-2026-12-27 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 28/12 11:24 | consolas-2026-12-28 | Alguien sabe Yo se? Por un Tafi mejor |
 | 29/12 16:33 | celulares-2026-12-29 | Grupo nuevo 2 (…4801) |
@@ -23,6 +22,7 @@ _Actualizado: 24/12/2026 20:21 (America/Argentina/Tucuman). Si esta fecha tiene 
 | 04/01 17:41 | calor-2027-01-04 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 05/01 10:52 | netbook-2027-01-05 | Alguien sabe Yo se? Por un Tafi mejor |
 | 06/01 16:18 | windows-2027-01-06 | Grupo nuevo 2 (…4801) |
+| 07/01 12:36 | celulares-2027-01-07 | Grupo nuevo 1 (…6047) |
 
 ## Desde cuándo se puede publicar en cada grupo
 
@@ -59,7 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-23 16:47:16 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-23 16:47:46 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-23 16:48:17 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-23 16:48:47 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
@@ -69,3 +68,4 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-23 16:50:47 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-23 22:10:54 WARNING  Telegram: Bad Gateway`
 - `2026-12-24 12:35:15 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
+- `2026-12-24 20:35:22 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
