@@ -1,13 +1,13 @@
 # Estado del agente
 
-_Actualizado: 27/12/2026 04:53 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 27/12/2026 16:55 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** b37c75f (24/12 20:21)
+- **Versión del agente:** 6432bd6 (27/12 04:53)
 - **Publicaciones hoy:** 0/3
-- **Últimos 7 días:** 2 publicada, 1 vencida
+- **Últimos 7 días:** 2 publicada, 2 vencida
 
 ## Próximas programadas
 
@@ -41,6 +41,7 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 | Fecha | Estado | Publicación | Grupo | Detalle |
 |---|---|---|---|---|
+| 27/12 04:53 | vencida | limpieza-2026-12-26 | Grupo nuevo 3 (…2145) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 | 22/12 13:35 | publicada | virus-2026-12-22 | FERIA AMERICANA TAFI VIEJO | Publicada automáticamente / captura: 20261222-133503-publicada.png |
 | 21/12 14:07 | publicada | limpieza-2026-12-21 | Grupo nuevo 1 (…6047) | Publicada automáticamente / captura: 20261221-140730-publicada.png |
 | 21/12 10:09 | vencida | consolas-2026-12-20 | Grupo nuevo 2 (…4801) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
@@ -55,7 +56,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 | 11/12 09:02 | vencida | celulares-2026-12-10 | Alguien Sabe!!! Tafi Viejo Ventas!!! | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 | 09/12 12:26 | publicada | consolas-2026-12-09 | Grupo nuevo 3 (…2145) | Publicada automáticamente / captura: 20261209-122607-publicada.png |
 | 07/12 17:27 | publicada | limpieza-2026-12-07 | FERIA AMERICANA TAFI VIEJO | Publicada automáticamente / captura: 20261207-172735-publicada.png |
-| 06/12 06:56 | vencida | windows-2026-12-05 | Grupo nuevo 1 (…6047) | Pasó el retraso máximo sin poder publicarse (se evita publicar en ráfaga) |
 
 ## Avisos y errores recientes del registro
 
