@@ -1,13 +1,13 @@
 # Estado del agente
 
-_Actualizado: 28/12/2026 11:59 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 29/12/2026 00:27 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** 1f1a521 (28/12 00:02)
-- **Publicaciones hoy:** 1/3
-- **Últimos 7 días:** 4 publicada, 1 vencida
+- **Versión del agente:** dd78728 (28/12 12:00)
+- **Publicaciones hoy:** 0/3
+- **Últimos 7 días:** 3 publicada, 1 vencida
 
 ## Próximas programadas
 
@@ -59,7 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-23 16:48:17 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-23 16:48:47 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-23 16:49:17 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-23 16:49:47 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
@@ -69,3 +68,4 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-24 12:35:15 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
 - `2026-12-24 20:35:22 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
 - `2026-12-28 00:03:00 WARNING  GitHub: no se pudo sincronizar. git push falló:`
+- `2026-12-28 22:10:49 WARNING  Telegram: Too Many Requests: retry after 5`
