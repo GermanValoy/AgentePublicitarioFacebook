@@ -1,19 +1,18 @@
 # Estado del agente
 
-_Actualizado: 30/12/2026 13:00 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
+_Actualizado: 02/01/2027 11:59 (America/Argentina/Tucuman). Si esta fecha tiene más de un día, el agente probablemente no está funcionando._
 
 - **Estado:** ✅ funcionando
 - **Modo:** aprobacion
 - **Telegram:** conectado
-- **Versión del agente:** f794e7d (30/12 00:22)
-- **Publicaciones hoy:** 1/3
+- **Versión del agente:** 06e383c (30/12 13:01)
+- **Publicaciones hoy:** 0/3
 - **Últimos 7 días:** 4 publicada, 1 vencida
 
 ## Próximas programadas
 
 | Cuándo | Publicación | Grupos |
 |---|---|---|
-| 31/12 10:46 | netbook-2026-12-31 | FERIA AMERICANA TAFI VIEJO |
 | 03/01 11:23 | remota-2027-01-03 | Grupo nuevo 3 (…2145) |
 | 04/01 17:41 | calor-2027-01-04 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 05/01 10:52 | netbook-2027-01-05 | Alguien sabe Yo se? Por un Tafi mejor |
@@ -23,6 +22,7 @@ _Actualizado: 30/12/2026 13:00 (America/Argentina/Tucuman). Si esta fecha tiene 
 | 11/01 13:12 | celulares-2027-01-11 | Grupo nuevo 3 (…2145) |
 | 12/01 18:26 | consolas-2027-01-12 | Alguien Sabe!!! Tafi Viejo Ventas!!! |
 | 13/01 11:44 | calor-2027-01-13 | Alguien sabe Yo se? Por un Tafi mejor |
+| 14/01 15:09 | remota-2027-01-14 | Grupo nuevo 2 (…4801) |
 
 ## Desde cuándo se puede publicar en cada grupo
 
@@ -59,7 +59,6 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 
 ## Avisos y errores recientes del registro
 
-- `2026-12-23 16:50:17 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-23 16:50:47 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [Errno 11001] getaddrinfo failed>`
 - `2026-12-23 22:10:54 WARNING  Telegram: Bad Gateway`
 - `2026-12-24 12:35:15 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
@@ -69,3 +68,4 @@ _Regla anti-baneo: no repetir en un grupo antes de 7 días. Programá cada grupo
 - `2026-12-29 22:11:21 WARNING  Telegram: Too Many Requests: retry after 5`
 - `2026-12-30 07:15:32 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto>`
 - `2026-12-30 09:47:53 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de`
+- `2026-12-30 13:47:50 WARNING  Telegram: Sin conexión con Telegram: <urlopen error [WinError 10065] Se ha intentado una operación de socket en un host no accesible>`
